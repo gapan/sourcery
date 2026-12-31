@@ -1,4 +1,6 @@
+import http.client
 import os
+from unittest import mock
 
 from sourcerylib.repository import (
     LogDirectory, Repository, SlackBuild, clean_output, fetch_info,
@@ -64,6 +66,14 @@ class RepositoryTest(SystemTestCase):
             self.assertEqual(
                 fetch_info(SlackBuild('foo', '1', '', *args)), (None, None))
 
+    def test_broken_download(self):
+        sb = SlackBuild('foo', '1', '', 'http://x/', 'foo/', ('README',))
+        for error in (http.client.IncompleteRead(b'x', 5),
+                      http.client.InvalidURL('x'), TimeoutError()):
+            with self.subTest(error), \
+                    mock.patch('urllib.request.urlopen', side_effect=error):
+                self.assertEqual(fetch_info(sb), (None, None))
+
 
 class LogTest(SystemTestCase):
 
@@ -86,4 +96,7 @@ class LogTest(SystemTestCase):
         self.assertEqual(clean_output(b'a\r\n 0%\b\b\b50%\n1\r2\nx'),
                          'a\n50%\n2\nx')
         self.assertEqual(clean_output(b'\x1b[31mred\x1b[0m\0'), 'red')
-        self.assertEqual(clean_output(b'caf\xe9'), 'caf\xe9')
+        self.assertEqual(clean_output(b'\x1b(B\x1b[mx\x1b]0;title\x07y'), 'xy')
+        # one bad line must not affect the others
+        self.assertEqual(clean_output(b'caf\xe9\n' + '‘x’'.encode()),
+                         'caf\xe9\n‘x’')

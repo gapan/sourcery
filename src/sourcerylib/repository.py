@@ -1,5 +1,6 @@
 """The available SlackBuilds, the installed packages and the build logs."""
 
+import http.client
 import os
 import re
 import urllib.request
@@ -22,11 +23,19 @@ class SlackBuild:
 
 
 def decode(data):
-    """Decode text that is UTF-8 most of the time."""
+    """Decode text that is UTF-8 most of the time.
+
+    If it's not, only the lines that need it are read as something else.
+    """
+    def decode_line(line):
+        try:
+            return line.decode('utf-8')
+        except UnicodeDecodeError:
+            return line.decode('latin-1')
     try:
         return data.decode('utf-8')
     except UnicodeDecodeError:
-        return data.decode('latin-1')
+        return '\n'.join(map(decode_line, data.split(b'\n')))
 
 
 def parse_data(text):
@@ -117,7 +126,8 @@ def fetch_text(slackbuild, filename, timeout=30):
     try:
         with urllib.request.urlopen(url, timeout=timeout) as f:
             return decode(f.read())
-    except (OSError, ValueError):  # includes URLError and timeouts
+    except (OSError, ValueError, http.client.HTTPException):
+        # OSError includes URLError and timeouts
         return None
 
 
@@ -169,6 +179,11 @@ class LogDirectory:
             pass
 
 
+# Escape sequences: window titles etc., colors etc., character sets, the rest
+ESCAPES = re.compile(r'\x1b(?:\][^\x07\x1b]*(?:\x07|\x1b\\)'
+                     r'|\[[0-?]*[ -/]*[@-~]|[ -/]+[0-~]|[0-Z\\^-~])')
+
+
 def clean_output(data):
     """Turn terminal output into plain text.
 
@@ -176,7 +191,8 @@ def clean_output(data):
     returns. Only what would be visible at the end is kept.
     """
     lines = []
-    for line in decode(data).replace('\0', '').split('\n'):
+    text = ESCAPES.sub('', decode(data).replace('\0', ''))
+    for line in text.split('\n'):
         line = line.rstrip('\r').rpartition('\r')[2]
         if '\b' in line:
             chars = []
@@ -186,5 +202,5 @@ def clean_output(data):
                 elif chars:
                     chars.pop()
             line = ''.join(chars)
-        lines.append(re.sub(r'\x1b\[[0-9;?]*[A-Za-z]', '', line))
+        lines.append(line)
     return '\n'.join(lines)

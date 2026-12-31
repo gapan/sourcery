@@ -227,6 +227,28 @@ class AppTest(SystemTestCase):
         self.assertFalse(self.visible('dialog_summary'))
         self.assertEqual(len(app.queue), 2)
 
+    def test_close_while_looking_for_dependencies(self):
+        app = self.start()
+        self.mark('app', 'install')
+        with mock.patch.dict(os.environ, FAKE_SLOW_DEPS='1'):
+            self.click('toolbutton_exec')
+        app.get('dialog_wait').close()
+        wait_for(lambda: not app.job)
+        self.settle()
+        self.assertFalse(self.visible('dialog_wait'))
+        self.assertFalse(self.visible('dialog_depmissing'))
+        self.assertFalse(self.visible('dialog_summary'))
+        # and it still works
+        self.click('toolbutton_exec')
+        self.wait_visible('dialog_summary')
+
+    def test_reinstall_with_new_dependency(self):
+        self.install('app')
+        app = self.start()
+        self.execute(('app', 'reinstall'))
+        self.assertEqual([(t.name, t.action) for t in app.tasks],
+                         [('lib', Action.INSTALL), ('app', Action.REINSTALL)])
+
     def test_missing_dependency(self):
         app = self.start()
         # one that is fine afterwards must not hide the error
@@ -318,6 +340,15 @@ class AppTest(SystemTestCase):
         self.assertTrue(self.visible('dialog_cacheupdate'))
         wait_for(lambda: self.names() == ['new'])
         self.assertFalse(self.visible('dialog_cacheupdate'))
+
+    def test_update_forgets_old_versions(self):
+        app = self.start()
+        self.mark('plain', 'install')
+        self.mark('lib', 'install')
+        self.write('build/slackbuilds_data',
+                   make_data(['lib']) + make_data(['plain'], '2.0'))
+        app.refresh()
+        self.assertEqual(app.queue.items(), [(('lib', '1.0'), Action.INSTALL)])
 
     def test_failed_update(self):
         self.start()

@@ -2703,6 +2703,7 @@ Public License instead of this License.  But first, please read
     <property name="focus-on-map">False</property>
     <property name="deletable">False</property>
     <property name="transient-for">sourcery</property>
+    <signal name="delete-event" handler="on_dialog_wait_delete_event" swapped="no"/>
     <child>
       <object class="GtkLabel" id="label36">
         <property name="visible">True</property>

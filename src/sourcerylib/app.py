@@ -166,6 +166,8 @@ class Sourcery:
         except OSError:
             self.repository = Repository()
             self.get('messagedialog_updateerror').show()
+        # after an update there can be other versions
+        self.queue.keep_only(lambda key: self.repository.get(*key))
         self.show_packages()
 
     def show_packages(self):
@@ -312,7 +314,8 @@ class Sourcery:
     #
 
     def on_sourcery_configure_event(self, widget, event):
-        self.config.window_size = tuple(widget.get_size())
+        if not widget.is_maximized():
+            self.config.window_size = tuple(widget.get_size())
 
     def on_sourcery_delete_event(self, widget, event):
         # closing it in the middle of an installation has to be explicit
@@ -335,7 +338,7 @@ class Sourcery:
         widget.get_toplevel().hide()
 
     def on_menuitem_legend_activate(self, widget):
-        self.get('dialog_iconlegend').show()
+        self.get('dialog_iconlegend').present()
 
     def on_menuitem_about_activate(self, widget):
         self.get('aboutdialog').show()
@@ -461,7 +464,7 @@ class Sourcery:
             self.get('label_pkginfo_' + name).set_text(text)
         self.get('textbuffer_pkginfo_readme').set_text(
             readme or _('Not available.'))
-        dialog.show()
+        dialog.present()
 
     #
     # Build options
@@ -493,15 +496,17 @@ class Sourcery:
     def on_toolbutton_exec_clicked(self, widget):
         if self.job or not self.queue:
             return
-        if not self.config.dependencies or \
-                not self.queue.keys(Action.INSTALL):
+        if not self.config.dependencies or not self.queue.to_build():
             self.show_summary(None)
             return
         output = bytearray()
 
         def exited(status):
+            cancelled = self.job.cancelled
             self.job = None
             self.get('dialog_wait').hide()
+            if cancelled:
+                return
             try:
                 names = parse_dependencies(
                     status, output.decode('utf-8', 'replace'))
@@ -512,6 +517,10 @@ class Sourcery:
         self.job = Process(dependency_command(self.queue), output.extend,
                            exited, env=dependency_environment())
         self.get('dialog_wait').show()
+
+    def on_dialog_wait_delete_event(self, widget, event):
+        self.cancel_job()
+        return True
 
     def show_dependency_error(self, error):
         if error.missing:
@@ -620,7 +629,7 @@ class Sourcery:
 
     def show_log(self, text):
         self.get('textbuffer_pkglog').set_text(text)
-        self.get('dialog_pkglog').show()
+        self.get('dialog_pkglog').present()
 
     def fill_loglist(self):
         self.ls_loglist.clear()
@@ -670,13 +679,17 @@ class Sourcery:
     #
 
     def on_menuitem_prefs_activate(self, widget):
+        dialog = self.get('dialog_prefs')
+        if dialog.get_visible():  # don't lose what has been changed in it
+            dialog.present()
+            return
         config = SlaptSrcConfig(self.paths.slaptsrcrc)
         self.ls_sources.clear()
         for source in config.sources:
             self.ls_sources.append((source,))
         self.get('entry_workingdir').set_text(config.builddir)
         self.get('checkbutton_prefs_deps').set_active(self.config.dependencies)
-        self.get('dialog_prefs').show()
+        dialog.show()
 
     def on_button_prefs_apply_clicked(self, widget):
         config = SlaptSrcConfig(self.paths.slaptsrcrc)
@@ -765,6 +778,7 @@ def main():
         print('sourcery: %s' % error, file=sys.stderr)
     # Gtk.Builder uses the one of the C library
     locale.bindtextdomain('sourcery', LOCALE_DIR)
+    locale.bind_textdomain_codeset('sourcery', 'UTF-8')
     gettext.bindtextdomain('sourcery', LOCALE_DIR)
     gettext.textdomain('sourcery')
 

@@ -11,6 +11,7 @@ case " $* " in
 		;;
 	*" --clean "*) ;;
 	*" -t -i "*)
+		[ -z "$FAKE_SLOW_DEPS" ] || sleep 60
 		shift 2
 		for i; do
 			case $i in

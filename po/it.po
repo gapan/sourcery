@@ -428,7 +428,7 @@ msgid ""
 "SlackBuild. Install it with GSlapt and try again. If you cannot find a "
 "package in GSlapt, you might have to disable dependencies or do some manual "
 "tweaking."
-msgstr "%(d) risulta essere una dipendenza mancante e non è disponibile come Slackbuild. Installalo tramite Gslapt e prova di nuovo. Se non trovi il pacchetto in Gslapt puoi procedere disabilitando le dipendenze oppure facendo qualche aggiustamento manuale."
+msgstr "%(d)s risulta essere una dipendenza mancante e non è disponibile come Slackbuild. Installalo tramite Gslapt e prova di nuovo. Se non trovi il pacchetto in Gslapt puoi procedere disabilitando le dipendenze oppure facendo qualche aggiustamento manuale."
 
 #: src/sourcery:588 src/sourcery:1220
 msgid "Status"

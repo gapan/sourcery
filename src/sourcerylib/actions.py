@@ -72,11 +72,22 @@ class ActionQueue:
         self._actions.clear()
         self._options.clear()
 
-    def keys(self, action):
-        return [k for k, a in self._actions.items() if a == action]
-
     def items(self):
         return list(self._actions.items())
+
+    def keep_only(self, available):
+        """Forget about whatever available(key) is not true for."""
+        for key in [k for k in self._actions if not available(k)]:
+            self.set(key, Action.NONE)
+
+    def to_build(self):
+        """What needs its dependencies.
+
+        That includes what is already installed: a newer version can have more
+        dependencies.
+        """
+        return [k for k, a in self._actions.items()
+                if a in (Action.INSTALL, Action.REINSTALL)]
 
 
 @dataclass(frozen=True)
@@ -100,7 +111,7 @@ def target(name, version):
 def dependency_command(queue):
     """A command that prints what has to be built, in the right order."""
     return ['slapt-src', '-t', '-i'] + [
-        target(*key) for key in queue.keys(Action.INSTALL)]
+        target(*key) for key in queue.to_build()]
 
 
 def dependency_environment():
@@ -135,7 +146,7 @@ def make_tasks(queue, repository, install_order=None):
     install_order has the names from parse_dependencies, or is None if
     dependencies should not be handled.
     """
-    requested = dict(queue.keys(Action.INSTALL))  # name: version
+    requested = dict(queue.to_build())  # name: version
     if install_order is None:
         install_order = list(requested)
     tasks = []
@@ -145,10 +156,11 @@ def make_tasks(queue, repository, install_order=None):
         if dependency:
             found = repository.find(name)
             version = found.version if found else ''
-        tasks.append(Task(name, version, Action.INSTALL,
+        action = Action.INSTALL if dependency else queue.get((name, version))
+        tasks.append(Task(name, version, action,
                           queue.options((name, version)), dependency))
     for (name, version), action in queue.items():
-        if action != Action.INSTALL or name in requested:
+        if action == Action.REMOVE or name in requested:
             tasks.append(Task(name, version, action,
                               queue.options((name, version))))
     return tasks

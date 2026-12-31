@@ -45,6 +45,17 @@ class QueueTest(unittest.TestCase):
         self.assertEqual(queue.items(), [(('app', '2'), Action.INSTALL)])
 
 
+    def test_keep_only(self):
+        queue = ActionQueue()
+        for key in (APP, LIB):
+            queue.set(key, Action.INSTALL)
+            queue.set_options(key, 'A=1')
+        queue.keep_only(lambda key: key == LIB)
+        self.assertEqual(queue.items(), [(LIB, Action.INSTALL)])
+        self.assertEqual((queue.options(APP), queue.options(LIB)),
+                         ('', 'A=1'))
+
+
 class DependenciesTest(unittest.TestCase):
 
     def test_order(self):
@@ -96,6 +107,14 @@ class TasksTest(unittest.TestCase):
         self.assertEqual(self.tasks(['lib', 'app']), [
             ('lib', '2', Action.INSTALL, False),
             ('app', '1', Action.INSTALL, False)])
+
+    def test_dependencies_of_reinstalled(self):
+        self.queue.set(APP, Action.REINSTALL)
+        self.assertEqual(dependency_command(self.queue),
+                         ['slapt-src', '-t', '-i', 'app:1'])
+        self.assertEqual(self.tasks(['lib', 'app']), [
+            ('lib', '2', Action.INSTALL, True),
+            ('app', '1', Action.REINSTALL, False)])
 
     def test_unknown_dependency(self):
         self.queue.set(APP, Action.INSTALL)
