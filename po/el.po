@@ -540,7 +540,7 @@ msgstr "Ε_μφάνιση"
 
 #: src/sourcery.ui:1582
 msgid "translator-credits"
-msgstr "Βλαχάβας Γεώργιος <vlahavas~at~gmail~dot~com>"
+msgstr "Γιώργος Βλαχάβας <gapan@salixos.org>"
 
 #~ msgid "Not available"
 #~ msgstr "Μη διαθέσιμο."
