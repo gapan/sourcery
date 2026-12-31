@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2014-06-18 14:24+0300\n"
+"POT-Creation-Date: 2026-12-31 21:34+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,229 +17,229 @@ msgstr ""
 "Content-Type: text/plain; charset=CHARSET\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: src/sourcery.glade:18
+#: src/sourcery.ui:18
 msgid ""
 "A graphical frontend to slapt-src, a utility to build and install packages "
 "from source using SlackBuilds and/or SLKBUILDs."
 msgstr ""
 
-#: src/sourcery.glade:696
+#: src/sourcery.ui:696
 msgid "translator-credits"
 msgstr ""
 
-#: src/sourcery.glade:724
+#: src/sourcery.ui:725
 msgid "Add SlackBuild source"
 msgstr ""
 
-#: src/sourcery.glade:792 src/sourcery.glade:1278
+#: src/sourcery.ui:795 src/sourcery.ui:1285
 msgid "SlackBuild source location:"
 msgstr ""
 
-#: src/sourcery.glade:835
+#: src/sourcery.ui:836
 msgid "Update SlackBuild Cache?"
 msgstr ""
 
-#: src/sourcery.glade:873
+#: src/sourcery.ui:875
 msgid "Rebuild SlackBuild cache"
 msgstr ""
 
-#: src/sourcery.glade:898
+#: src/sourcery.ui:899
 msgid "Configuration has changed. Do you want to rebuild the Slackbuild cache?"
 msgstr ""
 
-#: src/sourcery.glade:918
+#: src/sourcery.ui:920
 msgid "Updating..."
 msgstr ""
 
-#: src/sourcery.glade:971
+#: src/sourcery.ui:975
 msgid "Updating SlackBuild cache..."
 msgstr ""
 
-#: src/sourcery.glade:1061
+#: src/sourcery.ui:1067
 msgid "Clearing working directory. Please wait..."
 msgstr ""
 
-#: src/sourcery.glade:1097
+#: src/sourcery.ui:1102
 msgid "Missing dependency"
 msgstr ""
 
-#: src/sourcery.glade:1136
+#: src/sourcery.ui:1142
 msgid "Try again"
 msgstr ""
 
-#: src/sourcery.glade:1210
+#: src/sourcery.ui:1215
 msgid "Edit SlackBuild source"
 msgstr ""
 
-#: src/sourcery.glade:1321 src/sourcery.glade:2374
+#: src/sourcery.ui:1326 src/sourcery.ui:2395
 msgid "Error"
 msgstr ""
 
-#: src/sourcery.glade:1387
+#: src/sourcery.ui:1393
 msgid ""
 "There was an error while updating the SlackBuild cache. Make sure you have "
 "configured all sources properly and that you have a working internet "
 "connection."
 msgstr ""
 
-#: src/sourcery.glade:1413
+#: src/sourcery.ui:1420
 msgid "Progress"
 msgstr ""
 
-#: src/sourcery.glade:1465
+#: src/sourcery.ui:1475
 msgid "Overall progress"
 msgstr ""
 
-#: src/sourcery.glade:1509
+#: src/sourcery.ui:1519
 msgid ""
 "Please wait. This might take a while. Processing time varies, depending on "
 "the size and complexity of the software, from a few seconds to a few hours..."
 msgstr ""
 
-#: src/sourcery.glade:1526
+#: src/sourcery.ui:1548
 msgid "Getting SlackBuild information"
 msgstr ""
 
-#: src/sourcery.glade:1548
+#: src/sourcery.ui:1571
 msgid "Downloading SlackBuild information. Please wait..."
 msgstr ""
 
-#: src/sourcery.glade:1575
+#: src/sourcery.ui:1599
 msgid "First run"
 msgstr ""
 
-#: src/sourcery.glade:1612
+#: src/sourcery.ui:1637
 msgid "Create SlackBuild cache"
 msgstr ""
 
-#: src/sourcery.glade:1659
+#: src/sourcery.ui:1682
 msgid ""
 "It looks like this is the first time Sourcery is launched. The SlackBuild "
 "cache needs to be created first before Sourcery becomes useful. You will "
 "need a working internet connection to create the SlackBuild cache."
 msgstr ""
 
-#: src/sourcery.glade:1685 src/sourcery.glade:3902
+#: src/sourcery.ui:1709 src/sourcery.ui:3930
 msgid "Icon legend"
 msgstr ""
 
-#: src/sourcery.glade:1734
+#: src/sourcery.ui:1760
 msgid ""
 "<b>The following icons are used to indicate the current status of a "
 "SlackBuild:</b>"
 msgstr ""
 
-#: src/sourcery.glade:1757
+#: src/sourcery.ui:1782
 msgid "Not installed"
 msgstr ""
 
-#: src/sourcery.glade:1770
+#: src/sourcery.ui:1796
 msgid "A package with this name is already installed"
 msgstr ""
 
-#: src/sourcery.glade:1785
+#: src/sourcery.ui:1810
 msgid "The package is going to be installed"
 msgstr ""
 
-#: src/sourcery.glade:1800
+#: src/sourcery.ui:1824
 msgid ""
 "A package with this name is already installed and is going to be reinstalled"
 msgstr ""
 
-#: src/sourcery.glade:1815
+#: src/sourcery.ui:1838
 msgid "The package is going to be removed"
 msgstr ""
 
-#: src/sourcery.glade:1900 src/sourcery.glade:3880
+#: src/sourcery.ui:1921 src/sourcery.ui:3908
 msgid "SlackBuild logs"
 msgstr ""
 
-#: src/sourcery.glade:2006 src/sourcery.glade:2396
+#: src/sourcery.ui:2031 src/sourcery.ui:2418
 msgid "View log"
 msgstr ""
 
-#: src/sourcery.glade:2131
+#: src/sourcery.ui:2155
 msgid "<b>Name:</b>"
 msgstr ""
 
-#: src/sourcery.glade:2140
+#: src/sourcery.ui:2168
 msgid "<b>Version:</b>"
 msgstr ""
 
-#: src/sourcery.glade:2153
+#: src/sourcery.ui:2181
 msgid "<b>Source:</b>"
 msgstr ""
 
-#: src/sourcery.glade:2167
+#: src/sourcery.ui:2195
 msgid "<b>Files:</b>"
 msgstr ""
 
-#: src/sourcery.glade:2180
+#: src/sourcery.ui:2208
 msgid "<b>Location:</b>"
 msgstr ""
 
-#: src/sourcery.glade:2248
+#: src/sourcery.ui:2270
 msgid "<b>Dependencies:</b>"
 msgstr ""
 
-#: src/sourcery.glade:2293
+#: src/sourcery.ui:2312
 msgid "General information"
 msgstr ""
 
-#: src/sourcery.glade:2319 src/sourcery:1227
+#: src/sourcery.ui:2339 src/sourcerylib/app.py:94
 msgid "Description"
 msgstr ""
 
-#: src/sourcery.glade:2351
+#: src/sourcery.ui:2372
 msgid "README file"
 msgstr ""
 
-#: src/sourcery.glade:2552
+#: src/sourcery.ui:2577
 msgid "Preferences"
 msgstr ""
 
-#: src/sourcery.glade:2619
+#: src/sourcery.ui:2646
 msgid "<b>SlackBuild Sources</b>"
 msgstr ""
 
-#: src/sourcery.glade:2634
+#: src/sourcery.ui:2661
 msgid ""
 "<i>Sources closer to the top have higher priority. You can rearrange the "
 "order by dragging.</i>"
 msgstr ""
 
-#: src/sourcery.glade:2756
+#: src/sourcery.ui:2784
 msgid "Sources"
 msgstr ""
 
-#: src/sourcery.glade:2776
+#: src/sourcery.ui:2805
 msgid "<b>Source and package storage</b>"
 msgstr ""
 
-#: src/sourcery.glade:2805
+#: src/sourcery.ui:2832
 msgid "Clear working directory"
 msgstr ""
 
-#: src/sourcery.glade:2844
+#: src/sourcery.ui:2871
 msgid "Working Directory"
 msgstr ""
 
-#: src/sourcery.glade:2857
+#: src/sourcery.ui:2885
 msgid "Resolve dependencies"
 msgstr ""
 
-#: src/sourcery.glade:2875
+#: src/sourcery.ui:2903
 msgid ""
 "Dependency resolution is only available for the repositories that support "
 "it. SlackBuilds from SlackBuilds.org do not include any dependency "
 "information."
 msgstr ""
 
-#: src/sourcery.glade:2907
+#: src/sourcery.ui:2936
 msgid "Dependencies"
 msgstr ""
 
-#: src/sourcery.glade:3000
+#: src/sourcery.ui:3031
 msgid ""
 "You may set any extra options the SlackBuild accepts here. Consult each "
 "SlackBuild's README file for a list of those options. Spaces are not allowed "
@@ -247,172 +247,169 @@ msgid ""
 "g.:"
 msgstr ""
 
-#: src/sourcery.glade:3055
+#: src/sourcery.ui:3085
 msgid "Pending tasks"
 msgstr ""
 
-#: src/sourcery.glade:3149
+#: src/sourcery.ui:3182
 msgid "<b>Execute the following tasks?</b>"
 msgstr ""
 
-#: src/sourcery.glade:3163
+#: src/sourcery.ui:3196
 msgid ""
 "The following tasks are about to be performed. You can rearrange the "
 "processing order by dragging the items in the list."
 msgstr ""
 
-#: src/sourcery.glade:3244
+#: src/sourcery.ui:3276
 msgid "Working..."
 msgstr ""
 
-#: src/sourcery.glade:3259
+#: src/sourcery.ui:3291
 msgid "Please wait."
 msgstr ""
 
-#: src/sourcery.glade:3397 src/sourcery.glade:3400 src/sourcery.glade:3787
+#: src/sourcery.ui:3420 src/sourcery.ui:3423 src/sourcery.ui:3815
 msgid "Unmark"
 msgstr ""
 
-#: src/sourcery.glade:3408 src/sourcery.glade:3411 src/sourcery.glade:3798
+#: src/sourcery.ui:3431 src/sourcery.ui:3434 src/sourcery.ui:3826
 msgid "Install"
 msgstr ""
 
-#: src/sourcery.glade:3419 src/sourcery.glade:3422 src/sourcery.glade:3810
+#: src/sourcery.ui:3442 src/sourcery.ui:3445 src/sourcery.ui:3838
 msgid "Reinstall"
 msgstr ""
 
-#: src/sourcery.glade:3430 src/sourcery.glade:3822
+#: src/sourcery.ui:3453 src/sourcery.ui:3850
 msgid "Remove"
 msgstr ""
 
-#: src/sourcery.glade:3440 src/sourcery.glade:3443 src/sourcery.glade:3834
+#: src/sourcery.ui:3463 src/sourcery.ui:3466 src/sourcery.ui:3862
 msgid "Set options"
 msgstr ""
 
-#: src/sourcery.glade:3457 src/sourcery.glade:3852
+#: src/sourcery.ui:3480 src/sourcery.ui:3880
 msgid "Get information"
 msgstr ""
 
-#: src/sourcery.glade:3469
+#: src/sourcery.ui:3492
 msgid "Canceled"
 msgstr ""
 
-#: src/sourcery.glade:3478
+#: src/sourcery.ui:3501
 msgid "Canceled. Some tasks may have already been completed."
 msgstr ""
 
-#: src/sourcery.glade:3522
+#: src/sourcery.ui:3546
 msgid "Error parsing options"
 msgstr ""
 
-#: src/sourcery.glade:3531
+#: src/sourcery.ui:3555
 msgid ""
 "There was an error while parsing options. Please make sure they are entered "
 "correctly."
 msgstr ""
 
-#: src/sourcery.glade:3558
+#: src/sourcery.ui:3583
 msgid "Completed tasks"
 msgstr ""
 
-#: src/sourcery.glade:3568
+#: src/sourcery.ui:3593
 msgid "All tasks have been executed succesfully."
 msgstr ""
 
-#: src/sourcery.glade:3621
+#: src/sourcery.ui:3647
 msgid "Error updating package list."
 msgstr ""
 
-#: src/sourcery.glade:3681
+#: src/sourcery.ui:3709
 msgid "_File"
 msgstr ""
 
-#: src/sourcery.glade:3689 src/sourcery.glade:3940
+#: src/sourcery.ui:3717 src/sourcery.ui:3968
 msgid "Update"
 msgstr ""
 
-#: src/sourcery.glade:3692 src/sourcery.glade:3939
+#: src/sourcery.ui:3720 src/sourcery.ui:3967
 msgid "Update local SlackBuild cache"
 msgstr ""
 
-#: src/sourcery.glade:3701 src/sourcery.glade:3956
+#: src/sourcery.ui:3729 src/sourcery.ui:3984
 msgid "Execute"
 msgstr ""
 
-#: src/sourcery.glade:3736
+#: src/sourcery.ui:3764
 msgid "_Edit"
 msgstr ""
 
-#: src/sourcery.glade:3744
+#: src/sourcery.ui:3772
 msgid "Unmark all"
 msgstr ""
 
-#: src/sourcery.glade:3779
+#: src/sourcery.ui:3807
 msgid "_Package"
 msgstr ""
 
-#: src/sourcery.glade:3870
+#: src/sourcery.ui:3898
 msgid "_View"
 msgstr ""
 
-#: src/sourcery.glade:3894
+#: src/sourcery.ui:3922
 msgid "_Help"
 msgstr ""
 
-#: src/sourcery.glade:3955
+#: src/sourcery.ui:3983
 msgid "Execute pending actions"
 msgstr ""
 
-#: src/sourcery.glade:3998
+#: src/sourcery.ui:4026
 msgid "Search: "
 msgstr ""
 
-#: src/sourcery:142
+#: src/sourcerylib/app.py:93
+msgid "Status"
+msgstr ""
+
+#: src/sourcerylib/app.py:93 src/sourcerylib/app.py:95
+msgid "Name"
+msgstr ""
+
+#: src/sourcerylib/app.py:94 src/sourcerylib/app.py:95
+msgid "Version"
+msgstr ""
+
+#: src/sourcerylib/app.py:195
+msgid "Could not retrieve SlackBuild data"
+msgstr ""
+
+#: src/sourcerylib/app.py:197
 msgid "No SlackBuilds found"
 msgstr ""
 
-#: src/sourcery:144
+#: src/sourcerylib/app.py:199
 msgid "One SlackBuild found"
 msgstr ""
 
-#: src/sourcery:146
+#: src/sourcerylib/app.py:201
 #, python-format
 msgid "%(num)i SlackBuilds found"
 msgstr ""
 
-#: src/sourcery:150
-msgid "Could not retrieve SlackBuild data"
-msgstr ""
-
-#: src/sourcery:354
+#: src/sourcerylib/app.py:454
 msgid "SlackBuild information for"
 msgstr ""
 
-#: src/sourcery:362 src/sourcery:369
+#: src/sourcerylib/app.py:460 src/sourcerylib/app.py:463
 msgid "Not available."
 msgstr ""
 
-#: src/sourcery:422
+#: src/sourcerylib/app.py:475
 #, python-format
-msgid "%(pkg)s %(pkgver)s is going to be installed as a dependency"
+msgid "Set options for %(pkg)s %(ver)s"
 msgstr ""
 
-#: src/sourcery:432
-#, python-format
-msgid "%(pkg)s %(pkgver)s is going to be installed"
-msgstr ""
-
-#: src/sourcery:434
-#, python-format
-msgid "%(pkg)s %(pkgver)s is going to be reinstalled"
-msgstr ""
-
-#: src/sourcery:436
-#, python-format
-msgid "%(pkg)s %(pkgver)s is going to be removed"
-msgstr ""
-
-#: src/sourcery:441
+#: src/sourcerylib/app.py:518
 #, python-format
 msgid ""
 "%(d)s appears to be a missing dependency and it is not available as a "
@@ -421,32 +418,50 @@ msgid ""
 "tweaking."
 msgstr ""
 
-#: src/sourcery:588 src/sourcery:1220
-msgid "Status"
+#: src/sourcerylib/app.py:521
+msgid "There was an error while looking for dependencies."
 msgstr ""
 
-#: src/sourcery:651
+#: src/sourcerylib/app.py:534
 #, python-format
-msgid "Set options for %(pkg)s %(ver)s"
+msgid "%(pkg)s %(pkgver)s is going to be installed as a dependency"
 msgstr ""
 
-#: src/sourcery:819 src/sourcery:945 src/sourcery:995
-msgid "Build log for"
+#: src/sourcerylib/app.py:536
+#, python-format
+msgid "%(pkg)s %(pkgver)s is going to be installed"
 msgstr ""
 
-#: src/sourcery:867 src/sourcery:875
+#: src/sourcerylib/app.py:538
+#, python-format
+msgid "%(pkg)s %(pkgver)s is going to be reinstalled"
+msgstr ""
+
+#: src/sourcerylib/app.py:540
+#, python-format
+msgid "%(pkg)s %(pkgver)s is going to be removed"
+msgstr ""
+
+#: src/sourcerylib/app.py:566
 msgid "Downloading source files for"
 msgstr ""
 
-#: src/sourcery:872 src/sourcery:880
+#: src/sourcerylib/app.py:567
 msgid "Compiling"
 msgstr ""
 
-#: src/sourcery:883
+#: src/sourcerylib/app.py:568
 msgid "Removing"
 msgstr ""
 
-#: src/sourcery:903
+#: src/sourcerylib/app.py:602
+#, python-format
+msgid ""
+"There was an error while downloading source files for %(pkg)s %(pkgver)s. "
+"All pending actions will be purged from the processing queue."
+msgstr ""
+
+#: src/sourcerylib/app.py:603
 #, python-format
 msgid ""
 "There was an error while compiling %(pkg)s %(pkgver)s. All pending actions "
@@ -454,27 +469,23 @@ msgid ""
 "any errors during compiling."
 msgstr ""
 
-#: src/sourcery:910
+#: src/sourcerylib/app.py:604
 #, python-format
 msgid ""
-"There was an error while downloading source files for %(pkg)s %(pkgver)s. "
-"All pending actions will be purged from the processing queue."
+"There was an error while removing %(pkg)s %(pkgver)s. All pending actions "
+"will be purged from the processing queue."
 msgstr ""
 
-#: src/sourcery:955
-msgid "Not available"
+#: src/sourcerylib/app.py:610 src/sourcerylib/app.py:649
+msgid "Build log for"
 msgstr ""
 
-#: src/sourcery:1006
+#: src/sourcerylib/app.py:646
 msgid "Error reading log file."
 msgstr ""
 
-#: src/sourcery:1223 src/sourcery:1390
-msgid "Name"
-msgstr ""
-
-#: src/sourcery:1225 src/sourcery:1391
-msgid "Version"
+#: src/sourcerylib/app.py:751
+msgid "There was an error while clearing the cache."
 msgstr ""
 
 #: sourcery.desktop.in.h:1 sourcery-kde.desktop.in.h:1

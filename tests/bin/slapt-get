@@ -1,0 +1,5 @@
+#!/bin/bash
+echo "slapt-get $*" >> "$FAKE_CALLS"
+echo "Removing ${!#}"
+[ "${!#}" != stuck ] || exit 1
+rm -f "$FAKE_PACKAGES/${!#}"-*

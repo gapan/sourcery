@@ -1,0 +1,39 @@
+#!/bin/bash
+# Behaves like slapt-src, for a few SlackBuilds. $FAKE_CALLS is a file that
+# gets the arguments of every call. Every argument that has "fail", "slow" etc.
+# in the name of a package makes something happen.
+echo "slapt-src $*" >> "$FAKE_CALLS"
+pkg=${!#}; name=${pkg%%:*}
+case " $* " in
+	*" -u "*)
+		[ -z "$FAKE_SLOW_UPDATE" ] || sleep 60
+		[ -z "$FAKE_FAIL_UPDATE" ] || exit 1
+		;;
+	*" --clean "*) ;;
+	*" -t -i "*)
+		shift 2
+		for i; do
+			case $i in
+				needsmissing:*)
+					echo "Missing slackbuild: needsmissing requires nosuchpkg" >&2
+					echo "Unable to find all specified slackbuilds." >&2
+					exit 1 ;;
+				app:*) echo "INSTALL: lib" ;;
+			esac
+			echo "INSTALL: ${i%%:*}"
+		done
+		;;
+	*" -f "*)
+		echo "Fetching $name"
+		[ "$name" != failfetch ] || exit 1
+		;;
+	*" -i "*)
+		echo "Building $name with OPT=$OPT"
+		case $name in
+			failbuild) echo "it is broken" >&2; exit 1 ;;
+			slow) trap '' TERM; echo $$ > "$FAKE_PID"; sleep 60 & wait; sleep 60 ;;
+			asks) read -r answer; echo "answer: $answer" ;;
+		esac
+		touch "$FAKE_PACKAGES/$name-1.0-noarch-1"
+		;;
+esac

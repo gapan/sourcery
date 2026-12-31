@@ -36,7 +36,7 @@ pot:
 		-j \
 		-L Python \
 		-o po/sourcery.pot \
-		src/sourcery
+		src/sourcerylib/*.py
 	intltool-extract --type="gettext/ini" \
 		sourcery.desktop.in
 	intltool-extract --type="gettext/ini" \
@@ -48,8 +48,13 @@ pot:
 		-o po/sourcery.pot sourcery-kde.desktop.in.h
 	rm -f sourcery.desktop.in.h sourcery-kde.desktop.in.h
 
+.PHONY: check
+check:
+	tests/run
+
 .PHONY: clean
 clean:
+	rm -rf src/sourcerylib/__pycache__ tests/__pycache__
 	rm -f po/*.mo
 	rm -f po/*.po~
 	rm -f sourcery.desktop sourcery-kde.desktop
@@ -62,6 +67,8 @@ install: install-icons install-mo
 	install -d -m 755 $(DESTDIR)/etc
 	install -m 755 src/sourcery $(DESTDIR)/usr/sbin/
 	install -m 644 src/sourcery.ui $(DESTDIR)/usr/share/sourcery/
+	install -d -m 755 $(DESTDIR)/usr/share/sourcery/sourcerylib
+	install -m 644 src/sourcerylib/*.py $(DESTDIR)/usr/share/sourcery/sourcerylib/
 	install -m 644 sourcery.desktop $(DESTDIR)/usr/share/applications/
 	install -m 644 sourcery-kde.desktop $(DESTDIR)/usr/share/applications/
 	install -m 644 sourcery.conf $(DESTDIR)/etc/

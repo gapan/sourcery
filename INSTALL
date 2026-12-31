@@ -1,3 +1,13 @@
+Requirements
+------------
+
+ * python 3.9 or later, with PyGObject 3
+ * GTK+ 3.22 or later and VTE 2.91, with their introspection data
+ * python-textconfig: https://github.com/gapan/textconfig
+ * slapt-src and slapt-get
+
+gettext and intltool are also needed for building, and Xvfb for the tests.
+
 Installation
 ------------
 
@@ -13,3 +23,14 @@ as root. You can set DESTDIR to change the installation target:
 
  make install DESTDIR=/my/custom/installation/target
 
+Tests
+-----
+
+To run the tests, without installing anything:
+
+ make check
+
+There are also tests that use the real slapt-src and slapt-get. They install and
+remove a package, so run them as root and only in a disposable system:
+
+ SOURCERY_INTEGRATION=1 make check

@@ -1,0 +1,12 @@
+#!/bin/sh
+# Runs the tests in a virtual X server. The arguments are for unittest, e.g.
+#   tests/run tests.test_app.AppTest.test_cancel
+cd "$(dirname "$0")/.." || exit 1
+export GDK_BACKEND=x11 NO_AT_BRIDGE=1 GSETTINGS_BACKEND=memory LC_ALL=C.UTF-8
+export PYTHONDONTWRITEBYTECODE=1
+fifo=$(mktemp -u) && mkfifo "$fifo" || exit 1
+Xvfb -displayfd 3 -screen 0 1280x800x24 -nolisten tcp 3> "$fifo" 2> /dev/null &
+xvfb=$!
+trap 'kill $xvfb 2> /dev/null; wait $xvfb; rm -f "$fifo"' EXIT
+read -r number < "$fifo" || { echo "Xvfb does not work" >&2; exit 1; }
+DISPLAY=:$number python3 -W error::ResourceWarning -m unittest "$@"
