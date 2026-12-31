@@ -1,489 +1,539 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
-# 
+#
 # Translators:
 # Arif Budiman <arifpedia@gmail.com>, 2026
 msgid ""
 msgstr ""
 "Project-Id-Version: Salix\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2014-06-18 14:24+0300\n"
+"POT-Creation-Date: 2026-12-31 22:57+0200\n"
 "PO-Revision-Date: 2011-01-11 17:09+0000\n"
 "Last-Translator: Arif Budiman <arifpedia@gmail.com>, 2026\n"
-"Language-Team: Indonesian (http://app.transifex.com/gapan/salix/language/id/)\n"
+"Language-Team: Indonesian (http://app.transifex.com/gapan/salix/language/"
+"id/)\n"
+"Language: id\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: id\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: src/sourcery.glade:18
-msgid ""
-"A graphical frontend to slapt-src, a utility to build and install packages "
-"from source using SlackBuilds and/or SLKBUILDs."
-msgstr "Antarmuka grafis untuk slapt-src, sebuah utilitas untuk membangun dan menginstal paket dari sumber menggunakan SlackBuilds dan/atau SLKBUILDs."
-
-#: src/sourcery.glade:696
-msgid "translator-credits"
-msgstr "Arif Budiman <arifpedia@gmail.com>, 2026."
-
-#: src/sourcery.glade:724
-msgid "Add SlackBuild source"
-msgstr "Tambahkan sumber SlackBuild"
-
-#: src/sourcery.glade:792 src/sourcery.glade:1278
-msgid "SlackBuild source location:"
-msgstr "Lokasi sumber SlackBuild:"
-
-#: src/sourcery.glade:835
-msgid "Update SlackBuild Cache?"
-msgstr "Perbarui Cache SlackBuild?"
-
-#: src/sourcery.glade:873
-msgid "Rebuild SlackBuild cache"
-msgstr "Bangun ulang cache SlackBuild"
-
-#: src/sourcery.glade:898
-msgid ""
-"Configuration has changed. Do you want to rebuild the Slackbuild cache?"
-msgstr "Konfigurasi telah berubah. Apakah Anda ingin membangun ulang cache SlackBuild?"
-
-#: src/sourcery.glade:918
-msgid "Updating..."
-msgstr "Memperbarui..."
-
-#: src/sourcery.glade:971
-msgid "Updating SlackBuild cache..."
-msgstr "Memperbarui cache SlackBuild..."
-
-#: src/sourcery.glade:1061
-msgid "Clearing working directory. Please wait..."
-msgstr "Mengosongkan direktori kerja. Harap tunggu..."
-
-#: src/sourcery.glade:1097
-msgid "Missing dependency"
-msgstr "Dependensi hilang"
-
-#: src/sourcery.glade:1136
-msgid "Try again"
-msgstr "Coba lagi"
-
-#: src/sourcery.glade:1210
-msgid "Edit SlackBuild source"
-msgstr "Sunting sumber SlackBuild"
-
-#: src/sourcery.glade:1321 src/sourcery.glade:2374
-msgid "Error"
-msgstr "Kesalahan"
-
-#: src/sourcery.glade:1387
-msgid ""
-"There was an error while updating the SlackBuild cache. Make sure you have "
-"configured all sources properly and that you have a working internet "
-"connection."
-msgstr "Terjadi kesalahan saat memperbarui cache SlackBuild. Pastikan Anda telah mengonfigurasi semua sumber dengan benar dan Anda memiliki koneksi internet yang berfungsi."
-
-#: src/sourcery.glade:1413
-msgid "Progress"
-msgstr "Progres"
-
-#: src/sourcery.glade:1465
-msgid "Overall progress"
-msgstr "Progres keseluruhan"
-
-#: src/sourcery.glade:1509
-msgid ""
-"Please wait. This might take a while. Processing time varies, depending on "
-"the size and complexity of the software, from a few seconds to a few "
-"hours..."
-msgstr "Harap tunggu. Ini mungkin memerlukan waktu. Waktu pemrosesan bervariasi, bergantung pada ukuran dan kompleksitas perangkat lunak, dari beberapa detik hingga beberapa jam..."
-
-#: src/sourcery.glade:1526
-msgid "Getting SlackBuild information"
-msgstr "Mengambil informasi SlackBuild"
-
-#: src/sourcery.glade:1548
-msgid "Downloading SlackBuild information. Please wait..."
-msgstr "Mengunduh informasi SlackBuild. Harap tunggu..."
-
-#: src/sourcery.glade:1575
-msgid "First run"
-msgstr "Jalankan pertama kali"
-
-#: src/sourcery.glade:1612
-msgid "Create SlackBuild cache"
-msgstr "Buat cache SlackBuild"
-
-#: src/sourcery.glade:1659
-msgid ""
-"It looks like this is the first time Sourcery is launched. The SlackBuild "
-"cache needs to be created first before Sourcery becomes useful. You will "
-"need a working internet connection to create the SlackBuild cache."
-msgstr "Tampaknya ini adalah pertama kalinya Sourcery dijalankan. Cache SlackBuild perlu dibuat terlebih dahulu sebelum Sourcery menjadi berguna. Anda memerlukan koneksi internet yang berfungsi untuk membuat cache SlackBuild."
-
-#: src/sourcery.glade:1685 src/sourcery.glade:3902
-msgid "Icon legend"
-msgstr "Legenda ikon"
-
-#: src/sourcery.glade:1734
-msgid ""
-"<b>The following icons are used to indicate the current status of a "
-"SlackBuild:</b>"
-msgstr "<b>Ikon berikut digunakan untuk menunjukkan status SlackBuild saat ini:</b>"
-
-#: src/sourcery.glade:1757
-msgid "Not installed"
-msgstr "Tidak terinstal"
-
-#: src/sourcery.glade:1770
-msgid "A package with this name is already installed"
-msgstr "Paket dengan nama ini sudah terinstal"
-
-#: src/sourcery.glade:1785
-msgid "The package is going to be installed"
-msgstr "Paket akan diinstal"
-
-#: src/sourcery.glade:1800
-msgid ""
-"A package with this name is already installed and is going to be reinstalled"
-msgstr "Paket dengan nama ini sudah terinstal dan akan diinstal ulang"
-
-#: src/sourcery.glade:1815
-msgid "The package is going to be removed"
-msgstr "Paket akan dihapus"
-
-#: src/sourcery.glade:1900 src/sourcery.glade:3880
-msgid "SlackBuild logs"
-msgstr "Log SlackBuild"
-
-#: src/sourcery.glade:2006 src/sourcery.glade:2396
-msgid "View log"
-msgstr "Lihat log"
-
-#: src/sourcery.glade:2131
-msgid "<b>Name:</b>"
-msgstr "<b>Nama:</b>"
-
-#: src/sourcery.glade:2140
-msgid "<b>Version:</b>"
-msgstr "<b>Versi:</b>"
-
-#: src/sourcery.glade:2153
-msgid "<b>Source:</b>"
-msgstr "<b>Sumber:</b>"
-
-#: src/sourcery.glade:2167
-msgid "<b>Files:</b>"
-msgstr "<b>Berkas:</b>"
-
-#: src/sourcery.glade:2180
-msgid "<b>Location:</b>"
-msgstr "<b>Lokasi:</b>"
-
-#: src/sourcery.glade:2248
-msgid "<b>Dependencies:</b>"
-msgstr "<b>Dependensi:</b>"
-
-#: src/sourcery.glade:2293
-msgid "General information"
-msgstr "Informasi umum"
-
-#: src/sourcery.glade:2319 src/sourcery:1227
-msgid "Description"
-msgstr "Deskripsi"
-
-#: src/sourcery.glade:2351
-msgid "README file"
-msgstr "Berkas README"
-
-#: src/sourcery.glade:2552
-msgid "Preferences"
-msgstr "Preferensi"
-
-#: src/sourcery.glade:2619
-msgid "<b>SlackBuild Sources</b>"
-msgstr "<b>Sumber SlackBuild</b>"
-
-#: src/sourcery.glade:2634
-msgid ""
-"<i>Sources closer to the top have higher priority. You can rearrange the "
-"order by dragging.</i>"
-msgstr "<i>Sumber yang lebih dekat ke bagian atas memiliki prioritas lebih tinggi. Anda dapat menyusun ulang urutannya dengan menyeret.</i>"
-
-#: src/sourcery.glade:2756
-msgid "Sources"
-msgstr "Sumber"
-
-#: src/sourcery.glade:2776
-msgid "<b>Source and package storage</b>"
-msgstr "<b>Penyimpanan sumber dan paket</b>"
-
-#: src/sourcery.glade:2805
-msgid "Clear working directory"
-msgstr "Kosongkan direktori kerja"
-
-#: src/sourcery.glade:2844
-msgid "Working Directory"
-msgstr "Direktori Kerja"
-
-#: src/sourcery.glade:2857
-msgid "Resolve dependencies"
-msgstr "Selesaikan dependensi"
-
-#: src/sourcery.glade:2875
-msgid ""
-"Dependency resolution is only available for the repositories that support "
-"it. SlackBuilds from SlackBuilds.org do not include any dependency "
-"information."
-msgstr "Penyelesaian dependensi hanya tersedia untuk repositori yang mendukungnya. SlackBuild dari SlackBuilds.org tidak menyertakan informasi dependensi apa pun."
-
-#: src/sourcery.glade:2907
-msgid "Dependencies"
-msgstr "Dependensi"
-
-#: src/sourcery.glade:3000
-msgid ""
-"You may set any extra options the SlackBuild accepts here. Consult each "
-"SlackBuild's README file for a list of those options. Spaces are not allowed"
-" inside option names or definitions. Options should be separated by spaces, "
-"e.g.:"
-msgstr "Anda dapat mengatur opsi tambahan apa pun yang diterima SlackBuild di sini. Lihat berkas README masing-masing SlackBuild untuk daftar opsi tersebut. Spasi tidak diizinkan di dalam nama atau definisi opsi. Opsi harus dipisahkan dengan spasi, misalnya:"
-
-#: src/sourcery.glade:3055
-msgid "Pending tasks"
-msgstr "Tugas tertunda"
-
-#: src/sourcery.glade:3149
-msgid "<b>Execute the following tasks?</b>"
-msgstr "<b>Jalankan tugas berikut?</b>"
-
-#: src/sourcery.glade:3163
-msgid ""
-"The following tasks are about to be performed. You can rearrange the "
-"processing order by dragging the items in the list."
-msgstr "Tugas berikut akan dijalankan. Anda dapat menyusun ulang urutan pemrosesan dengan menyeret item di daftar."
-
-#: src/sourcery.glade:3244
-msgid "Working..."
-msgstr "Bekerja..."
-
-#: src/sourcery.glade:3259
-msgid "Please wait."
-msgstr "Harap tunggu."
-
-#: src/sourcery.glade:3397 src/sourcery.glade:3400 src/sourcery.glade:3787
-msgid "Unmark"
-msgstr "Batalkan tanda"
-
-#: src/sourcery.glade:3408 src/sourcery.glade:3411 src/sourcery.glade:3798
-msgid "Install"
-msgstr "Instal"
-
-#: src/sourcery.glade:3419 src/sourcery.glade:3422 src/sourcery.glade:3810
-msgid "Reinstall"
-msgstr "Instal ulang"
-
-#: src/sourcery.glade:3430 src/sourcery.glade:3822
-msgid "Remove"
-msgstr "Hapus"
-
-#: src/sourcery.glade:3440 src/sourcery.glade:3443 src/sourcery.glade:3834
-msgid "Set options"
-msgstr "Atur opsi"
-
-#: src/sourcery.glade:3457 src/sourcery.glade:3852
-msgid "Get information"
-msgstr "Ambil informasi"
-
-#: src/sourcery.glade:3469
-msgid "Canceled"
-msgstr "Dibatalkan"
-
-#: src/sourcery.glade:3478
-msgid "Canceled. Some tasks may have already been completed."
-msgstr "Dibatalkan. Beberapa tugas mungkin sudah diselesaikan."
-
-#: src/sourcery.glade:3522
-msgid "Error parsing options"
-msgstr "Kesalahan saat mengurai opsi"
-
-#: src/sourcery.glade:3531
-msgid ""
-"There was an error while parsing options. Please make sure they are entered "
-"correctly."
-msgstr "Terjadi kesalahan saat mengurai opsi. Pastikan opsi dimasukkan dengan benar."
-
-#: src/sourcery.glade:3558
-msgid "Completed tasks"
-msgstr "Tugas selesai"
-
-#: src/sourcery.glade:3568
-msgid "All tasks have been executed succesfully."
-msgstr "Semua tugas telah dijalankan dengan sukses."
-
-#: src/sourcery.glade:3621
-msgid "Error updating package list."
-msgstr "Kesalahan saat memperbarui daftar paket."
-
-#: src/sourcery.glade:3681
-msgid "_File"
-msgstr "Berkas"
-
-#: src/sourcery.glade:3689 src/sourcery.glade:3940
-msgid "Update"
-msgstr "Perbarui"
-
-#: src/sourcery.glade:3692 src/sourcery.glade:3939
-msgid "Update local SlackBuild cache"
-msgstr "Perbarui cache SlackBuild lokal"
-
-#: src/sourcery.glade:3701 src/sourcery.glade:3956
-msgid "Execute"
-msgstr "Jalankan"
-
-#: src/sourcery.glade:3736
-msgid "_Edit"
-msgstr "_Edit"
-
-#: src/sourcery.glade:3744
-msgid "Unmark all"
-msgstr "Batalkan semua tanda"
-
-#: src/sourcery.glade:3779
-msgid "_Package"
-msgstr "Paket"
-
-#: src/sourcery.glade:3870
-msgid "_View"
-msgstr "Tampilan"
-
-#: src/sourcery.glade:3894
-msgid "_Help"
-msgstr "Bantuan"
-
-#: src/sourcery.glade:3955
-msgid "Execute pending actions"
-msgstr "Jalankan tindakan tertunda"
-
-#: src/sourcery.glade:3998
-msgid "Search: "
-msgstr "Cari: "
-
-#: src/sourcery:142
-msgid "No SlackBuilds found"
-msgstr "Tidak ditemukan SlackBuild"
-
-#: src/sourcery:144
-msgid "One SlackBuild found"
-msgstr "Satu SlackBuild ditemukan"
-
-#: src/sourcery:146
-#, python-format
-msgid "%(num)i SlackBuilds found"
-msgstr "%(num)i SlackBuild ditemukan"
-
-#: src/sourcery:150
-msgid "Could not retrieve SlackBuild data"
-msgstr "Tidak dapat mengambil data SlackBuild"
-
-#: src/sourcery:354
-msgid "SlackBuild information for"
-msgstr "Informasi SlackBuild untuk"
-
-#: src/sourcery:362 src/sourcery:369
-msgid "Not available."
-msgstr "Tidak tersedia."
-
-#: src/sourcery:422
-#, python-format
-msgid "%(pkg)s %(pkgver)s is going to be installed as a dependency"
-msgstr "%(pkg)s %(pkgver)s akan diinstal sebagai dependensi"
-
-#: src/sourcery:432
-#, python-format
-msgid "%(pkg)s %(pkgver)s is going to be installed"
-msgstr "%(pkg)s %(pkgver)s akan diinstal"
-
-#: src/sourcery:434
-#, python-format
-msgid "%(pkg)s %(pkgver)s is going to be reinstalled"
-msgstr "%(pkg)s %(pkgver)s akan diinstal ulang"
-
-#: src/sourcery:436
-#, python-format
-msgid "%(pkg)s %(pkgver)s is going to be removed"
-msgstr "%(pkg)s %(pkgver)s akan dihapus"
-
-#: src/sourcery:441
+#: src/sourcerylib/app.py:527
 #, python-format
 msgid ""
 "%(d)s appears to be a missing dependency and it is not available as a "
 "SlackBuild. Install it with GSlapt and try again. If you cannot find a "
 "package in GSlapt, you might have to disable dependencies or do some manual "
 "tweaking."
-msgstr "%(d)s tampaknya merupakan dependensi yang hilang dan tidak tersedia sebagai SlackBuild. Instal dengan GSlapt dan coba lagi. Jika Anda tidak dapat menemukan paket di GSlapt, Anda mungkin harus menonaktifkan dependensi atau melakukan penyesuaian manual."
+msgstr ""
+"%(d)s tampaknya merupakan dependensi yang hilang dan tidak tersedia sebagai "
+"SlackBuild. Instal dengan GSlapt dan coba lagi. Jika Anda tidak dapat "
+"menemukan paket di GSlapt, Anda mungkin harus menonaktifkan dependensi atau "
+"melakukan penyesuaian manual."
 
-#: src/sourcery:588 src/sourcery:1220
-msgid "Status"
-msgstr "Status"
+#: src/sourcerylib/app.py:203
+#, python-format
+msgid "%(num)i SlackBuilds found"
+msgstr "%(num)i SlackBuild ditemukan"
 
-#: src/sourcery:651
+#: src/sourcerylib/app.py:545
+#, python-format
+msgid "%(pkg)s %(pkgver)s is going to be installed"
+msgstr "%(pkg)s %(pkgver)s akan diinstal"
+
+#: src/sourcerylib/app.py:543
+#, python-format
+msgid "%(pkg)s %(pkgver)s is going to be installed as a dependency"
+msgstr "%(pkg)s %(pkgver)s akan diinstal sebagai dependensi"
+
+#: src/sourcerylib/app.py:547
+#, python-format
+msgid "%(pkg)s %(pkgver)s is going to be reinstalled"
+msgstr "%(pkg)s %(pkgver)s akan diinstal ulang"
+
+#: src/sourcerylib/app.py:549
+#, python-format
+msgid "%(pkg)s %(pkgver)s is going to be removed"
+msgstr "%(pkg)s %(pkgver)s akan dihapus"
+
+#: src/sourcery.ui:4012
+msgid "<b>Dependencies:</b>"
+msgstr "<b>Dependensi:</b>"
+
+#: src/sourcery.ui:3743
+msgid "<b>Execute the following tasks?</b>"
+msgstr "<b>Jalankan tugas berikut?</b>"
+
+#: src/sourcery.ui:3937
+msgid "<b>Files:</b>"
+msgstr "<b>Berkas:</b>"
+
+#: src/sourcery.ui:3951
+msgid "<b>Location:</b>"
+msgstr "<b>Lokasi:</b>"
+
+#: src/sourcery.ui:3898
+msgid "<b>Name:</b>"
+msgstr "<b>Nama:</b>"
+
+#: src/sourcery.ui:2997
+msgid "<b>SlackBuild Sources</b>"
+msgstr "<b>Sumber SlackBuild</b>"
+
+#: src/sourcery.ui:3161
+msgid "<b>Source and package storage</b>"
+msgstr "<b>Penyimpanan sumber dan paket</b>"
+
+#: src/sourcery.ui:3924
+msgid "<b>Source:</b>"
+msgstr "<b>Sumber:</b>"
+
+#: src/sourcery.ui:59
+msgid ""
+"<b>The following icons are used to indicate the current status of a "
+"SlackBuild:</b>"
+msgstr ""
+"<b>Ikon berikut digunakan untuk menunjukkan status SlackBuild saat ini:</b>"
+
+#: src/sourcery.ui:3911
+msgid "<b>Version:</b>"
+msgstr "<b>Versi:</b>"
+
+#: src/sourcery.ui:3012
+msgid ""
+"<i>Sources closer to the top have higher priority. You can rearrange the "
+"order by dragging.</i>"
+msgstr ""
+"<i>Sumber yang lebih dekat ke bagian atas memiliki prioritas lebih tinggi. "
+"Anda dapat menyusun ulang urutannya dengan menyeret.</i>"
+
+#: sourcery.desktop.in.h:2 sourcery-kde.desktop.in.h:2
+msgid "A graphical frontend to slapt-src"
+msgstr "Frontend grafis untuk slapt-src"
+
+#: src/sourcery.ui:904
+msgid ""
+"A graphical frontend to slapt-src, a utility to build and install packages "
+"from source using SlackBuilds and/or SLKBUILDs."
+msgstr ""
+"Antarmuka grafis untuk slapt-src, sebuah utilitas untuk membangun dan "
+"menginstal paket dari sumber menggunakan SlackBuilds dan/atau SLKBUILDs."
+
+#: src/sourcery.ui:95
+msgid "A package with this name is already installed"
+msgstr "Paket dengan nama ini sudah terinstal"
+
+#: src/sourcery.ui:123
+msgid ""
+"A package with this name is already installed and is going to be reinstalled"
+msgstr "Paket dengan nama ini sudah terinstal dan akan diinstal ulang"
+
+#: src/sourcery.ui:3321
+msgid "Add SlackBuild source"
+msgstr "Tambahkan sumber SlackBuild"
+
+#: src/sourcery.ui:2819
+msgid "All tasks have been executed succesfully."
+msgstr "Semua tugas telah dijalankan dengan sukses."
+
+#: src/sourcerylib/app.py:619 src/sourcerylib/app.py:658
+msgid "Build log for"
+msgstr "Log build untuk"
+
+#: src/sourcery.ui:2718
+msgid "Canceled"
+msgstr "Dibatalkan"
+
+#: src/sourcery.ui:2727
+msgid "Canceled. Some tasks may have already been completed."
+msgstr "Dibatalkan. Beberapa tugas mungkin sudah diselesaikan."
+
+#: src/sourcery.ui:3189
+msgid "Clear working directory"
+msgstr "Kosongkan direktori kerja"
+
+#: src/sourcery.ui:3489
+msgid "Clearing working directory. Please wait..."
+msgstr "Mengosongkan direktori kerja. Harap tunggu..."
+
+#: src/sourcerylib/app.py:576
+msgid "Compiling"
+msgstr "Mengompilasi"
+
+#: src/sourcery.ui:2809
+msgid "Completed tasks"
+msgstr "Tugas selesai"
+
+#: src/sourcery.ui:1674
+msgid "Configuration has changed. Do you want to rebuild the Slackbuild cache?"
+msgstr ""
+"Konfigurasi telah berubah. Apakah Anda ingin membangun ulang cache "
+"SlackBuild?"
+
+#: src/sourcerylib/app.py:197
+msgid "Could not retrieve SlackBuild data"
+msgstr "Tidak dapat mengambil data SlackBuild"
+
+#: src/sourcery.ui:2209
+msgid "Create SlackBuild cache"
+msgstr "Buat cache SlackBuild"
+
+#: src/sourcery.ui:3297
+msgid "Dependencies"
+msgstr "Dependensi"
+
+#: src/sourcery.ui:3263
+msgid ""
+"Dependency resolution is only available for the repositories that support "
+"it. SlackBuilds from SlackBuilds.org do not include any dependency "
+"information."
+msgstr ""
+"Penyelesaian dependensi hanya tersedia untuk repositori yang mendukungnya. "
+"SlackBuild dari SlackBuilds.org tidak menyertakan informasi dependensi apa "
+"pun."
+
+#: src/sourcery.ui:4101 src/sourcerylib/app.py:94
+msgid "Description"
+msgstr "Deskripsi"
+
+#: src/sourcery.ui:2143
+msgid "Downloading SlackBuild information. Please wait..."
+msgstr "Mengunduh informasi SlackBuild. Harap tunggu..."
+
+#: src/sourcerylib/app.py:575
+msgid "Downloading source files for"
+msgstr "Mengunduh berkas sumber untuk"
+
+#: src/sourcery.ui:3524
+msgid "Edit SlackBuild source"
+msgstr "Sunting sumber SlackBuild"
+
+#: src/sourcery.ui:1898 src/sourcery.ui:2461
+msgid "Error"
+msgstr "Kesalahan"
+
+#: src/sourcery.ui:2772
+msgid "Error parsing options"
+msgstr "Kesalahan saat mengurai opsi"
+
+#: src/sourcerylib/app.py:655
+msgid "Error reading log file."
+msgstr "Kesalahan saat membaca berkas log."
+
+#: src/sourcery.ui:2873
+msgid "Error updating package list."
+msgstr "Kesalahan saat memperbarui daftar paket."
+
+#: src/sourcery.ui:448 src/sourcery.ui:703
+msgid "Execute"
+msgstr "Jalankan"
+
+#: src/sourcery.ui:702
+msgid "Execute pending actions"
+msgstr "Jalankan tindakan tertunda"
+
+#: src/sourcery.ui:2171
+msgid "First run"
+msgstr "Jalankan pertama kali"
+
+#: src/sourcery.ui:4074
+msgid "General information"
+msgstr "Informasi umum"
+
+#: src/sourcery.ui:377 src/sourcery.ui:599
+msgid "Get information"
+msgstr "Ambil informasi"
+
+#: src/sourcery.ui:2120
+msgid "Getting SlackBuild information"
+msgstr "Mengambil informasi SlackBuild"
+
+#: src/sourcery.ui:8 src/sourcery.ui:649
+msgid "Icon legend"
+msgstr "Legenda ikon"
+
+#: src/sourcery.ui:328 src/sourcery.ui:331 src/sourcery.ui:545
+msgid "Install"
+msgstr "Instal"
+
+#: src/sourcery.ui:2254
+msgid ""
+"It looks like this is the first time Sourcery is launched. The SlackBuild "
+"cache needs to be created first before Sourcery becomes useful. You will "
+"need a working internet connection to create the SlackBuild cache."
+msgstr ""
+"Tampaknya ini adalah pertama kalinya Sourcery dijalankan. Cache SlackBuild "
+"perlu dibuat terlebih dahulu sebelum Sourcery menjadi berguna. Anda "
+"memerlukan koneksi internet yang berfungsi untuk membuat cache SlackBuild."
+
+#: src/sourcery.ui:1785
+msgid "Missing dependency"
+msgstr "Dependensi hilang"
+
+#: src/sourcerylib/app.py:93 src/sourcerylib/app.py:95
+msgid "Name"
+msgstr "Nama"
+
+#: src/sourcerylib/app.py:199
+msgid "No SlackBuilds found"
+msgstr "Tidak ditemukan SlackBuild"
+
+#: src/sourcerylib/app.py:463 src/sourcerylib/app.py:466
+msgid "Not available."
+msgstr "Tidak tersedia."
+
+#: src/sourcery.ui:81
+msgid "Not installed"
+msgstr "Tidak terinstal"
+
+#: src/sourcerylib/app.py:201
+msgid "One SlackBuild found"
+msgstr "Satu SlackBuild ditemukan"
+
+#: src/sourcery.ui:2046
+msgid "Overall progress"
+msgstr "Progres keseluruhan"
+
+#: src/sourcery.ui:3647
+msgid "Pending tasks"
+msgstr "Tugas tertunda"
+
+#: src/sourcery.ui:2711
+msgid "Please wait."
+msgstr "Harap tunggu."
+
+#: src/sourcery.ui:2091
+msgid ""
+"Please wait. This might take a while. Processing time varies, depending on "
+"the size and complexity of the software, from a few seconds to a few hours..."
+msgstr ""
+"Harap tunggu. Ini mungkin memerlukan waktu. Waktu pemrosesan bervariasi, "
+"bergantung pada ukuran dan kompleksitas perangkat lunak, dari beberapa detik "
+"hingga beberapa jam..."
+
+#: src/sourcery.ui:2924
+msgid "Preferences"
+msgstr "Preferensi"
+
+#: src/sourcery.ui:1992
+msgid "Progress"
+msgstr "Progres"
+
+#: src/sourcery.ui:4132
+msgid "README file"
+msgstr "Berkas README"
+
+#: src/sourcery.ui:1650
+msgid "Rebuild SlackBuild cache"
+msgstr "Bangun ulang cache SlackBuild"
+
+#: src/sourcery.ui:339 src/sourcery.ui:342 src/sourcery.ui:557
+msgid "Reinstall"
+msgstr "Instal ulang"
+
+#: src/sourcery.ui:350 src/sourcery.ui:569
+msgid "Remove"
+msgstr "Hapus"
+
+#: src/sourcerylib/app.py:577
+msgid "Removing"
+msgstr "Menghapus"
+
+#: src/sourcery.ui:3246
+msgid "Resolve dependencies"
+msgstr "Selesaikan dependensi"
+
+#: src/sourcery.ui:744
+msgid "Search: "
+msgstr "Cari: "
+
+#: src/sourcery.ui:360 src/sourcery.ui:363 src/sourcery.ui:581
+msgid "Set options"
+msgstr "Atur opsi"
+
+#: src/sourcerylib/app.py:478
 #, python-format
 msgid "Set options for %(pkg)s %(ver)s"
 msgstr "Atur opsi untuk %(pkg)s %(ver)s"
 
-#: src/sourcery:819 src/sourcery:945 src/sourcery:995
-msgid "Build log for"
-msgstr "Log build untuk"
+#: src/sourcerylib/app.py:457
+msgid "SlackBuild information for"
+msgstr "Informasi SlackBuild untuk"
 
-#: src/sourcery:867 src/sourcery:875
-msgid "Downloading source files for"
-msgstr "Mengunduh berkas sumber untuk"
+#: src/sourcery.ui:627 src/sourcery.ui:2282
+msgid "SlackBuild logs"
+msgstr "Log SlackBuild"
 
-#: src/sourcery:872 src/sourcery:880
-msgid "Compiling"
-msgstr "Mengompilasi"
-
-#: src/sourcery:883
-msgid "Removing"
-msgstr "Menghapus"
-
-#: src/sourcery:903
-#, python-format
-msgid ""
-"There was an error while compiling %(pkg)s %(pkgver)s. All pending actions "
-"will be purged from the processing queue. You can review the log file for "
-"any errors during compiling."
-msgstr "Terjadi kesalahan saat mengompilasi %(pkg)s %(pkgver)s. Semua tindakan tertunda akan dihapus dari antrean pemrosesan. Anda dapat meninjau berkas log untuk kesalahan apa pun selama kompilasi."
-
-#: src/sourcery:910
-#, python-format
-msgid ""
-"There was an error while downloading source files for %(pkg)s %(pkgver)s. "
-"All pending actions will be purged from the processing queue."
-msgstr "Terjadi kesalahan saat mengunduh berkas sumber untuk %(pkg)s %(pkgver)s. Semua tindakan tertunda akan dihapus dari antrean pemrosesan."
-
-#: src/sourcery:955
-msgid "Not available"
-msgstr "Tidak tersedia"
-
-#: src/sourcery:1006
-msgid "Error reading log file."
-msgstr "Kesalahan saat membaca berkas log."
-
-#: src/sourcery:1223 src/sourcery:1390
-msgid "Name"
-msgstr "Nama"
-
-#: src/sourcery:1225 src/sourcery:1391
-msgid "Version"
-msgstr "Versi"
+#: src/sourcery.ui:3390 src/sourcery.ui:3593
+msgid "SlackBuild source location:"
+msgstr "Lokasi sumber SlackBuild:"
 
 #: sourcery.desktop.in.h:1 sourcery-kde.desktop.in.h:1
 msgid "Sourcery SlackBuild Manager"
 msgstr "Manajer SlackBuild Sourcery"
 
-#: sourcery.desktop.in.h:2 sourcery-kde.desktop.in.h:2
-msgid "A graphical frontend to slapt-src"
-msgstr "Frontend grafis untuk slapt-src"
+#: src/sourcery.ui:3137
+msgid "Sources"
+msgstr "Sumber"
+
+#: src/sourcerylib/app.py:93
+msgid "Status"
+msgstr "Status"
+
+#: src/sourcery.ui:3757
+msgid ""
+"The following tasks are about to be performed. You can rearrange the "
+"processing order by dragging the items in the list."
+msgstr ""
+"Tugas berikut akan dijalankan. Anda dapat menyusun ulang urutan pemrosesan "
+"dengan menyeret item di daftar."
+
+#: src/sourcery.ui:109
+msgid "The package is going to be installed"
+msgstr "Paket akan diinstal"
+
+#: src/sourcery.ui:137
+msgid "The package is going to be removed"
+msgstr "Paket akan dihapus"
+
+#: src/sourcerylib/app.py:764
+msgid "There was an error while clearing the cache."
+msgstr "Terjadi kesalahan saat mengosongkan cache."
+
+#: src/sourcerylib/app.py:612
+#, python-format
+msgid ""
+"There was an error while compiling %(pkg)s %(pkgver)s. All pending actions "
+"will be purged from the processing queue. You can review the log file for "
+"any errors during compiling."
+msgstr ""
+"Terjadi kesalahan saat mengompilasi %(pkg)s %(pkgver)s. Semua tindakan "
+"tertunda akan dihapus dari antrean pemrosesan. Anda dapat meninjau berkas "
+"log untuk kesalahan apa pun selama kompilasi."
+
+#: src/sourcerylib/app.py:611
+#, python-format
+msgid ""
+"There was an error while downloading source files for %(pkg)s %(pkgver)s. "
+"All pending actions will be purged from the processing queue."
+msgstr ""
+"Terjadi kesalahan saat mengunduh berkas sumber untuk %(pkg)s %(pkgver)s. "
+"Semua tindakan tertunda akan dihapus dari antrean pemrosesan."
+
+#: src/sourcerylib/app.py:530
+msgid "There was an error while looking for dependencies."
+msgstr "Terjadi kesalahan saat mencari dependensi."
+
+#: src/sourcery.ui:2781
+msgid ""
+"There was an error while parsing options. Please make sure they are entered "
+"correctly."
+msgstr ""
+"Terjadi kesalahan saat mengurai opsi. Pastikan opsi dimasukkan dengan benar."
+
+#: src/sourcerylib/app.py:613
+#, python-format
+msgid ""
+"There was an error while removing %(pkg)s %(pkgver)s. All pending actions "
+"will be purged from the processing queue."
+msgstr ""
+"Terjadi kesalahan saat menghapus %(pkg)s %(pkgver)s. Semua tindakan tertunda "
+"akan dihapus dari antrean pemrosesan."
+
+#: src/sourcery.ui:1965
+msgid ""
+"There was an error while updating the SlackBuild cache. Make sure you have "
+"configured all sources properly and that you have a working internet "
+"connection."
+msgstr ""
+"Terjadi kesalahan saat memperbarui cache SlackBuild. Pastikan Anda telah "
+"mengonfigurasi semua sumber dengan benar dan Anda memiliki koneksi internet "
+"yang berfungsi."
+
+#: src/sourcery.ui:1825
+msgid "Try again"
+msgstr "Coba lagi"
+
+#: src/sourcery.ui:317 src/sourcery.ui:320 src/sourcery.ui:534
+msgid "Unmark"
+msgstr "Batalkan tanda"
+
+#: src/sourcery.ui:491
+msgid "Unmark all"
+msgstr "Batalkan semua tanda"
+
+#: src/sourcery.ui:436 src/sourcery.ui:687
+msgid "Update"
+msgstr "Perbarui"
+
+#: src/sourcery.ui:1611
+msgid "Update SlackBuild Cache?"
+msgstr "Perbarui Cache SlackBuild?"
+
+#: src/sourcery.ui:439 src/sourcery.ui:686
+msgid "Update local SlackBuild cache"
+msgstr "Perbarui cache SlackBuild lokal"
+
+#: src/sourcery.ui:1750
+msgid "Updating SlackBuild cache..."
+msgstr "Memperbarui cache SlackBuild..."
+
+#: src/sourcery.ui:1695
+msgid "Updating..."
+msgstr "Memperbarui..."
+
+#: src/sourcerylib/app.py:94 src/sourcerylib/app.py:95
+msgid "Version"
+msgstr "Versi"
+
+#: src/sourcery.ui:2393 src/sourcery.ui:2484
+msgid "View log"
+msgstr "Lihat log"
+
+#: src/sourcery.ui:3228
+msgid "Working Directory"
+msgstr "Direktori Kerja"
+
+#: src/sourcery.ui:2695
+msgid "Working..."
+msgstr "Bekerja..."
+
+#: src/sourcery.ui:2641
+msgid ""
+"You may set any extra options the SlackBuild accepts here. Consult each "
+"SlackBuild's README file for a list of those options. Spaces are not allowed "
+"inside option names or definitions. Options should be separated by spaces, e."
+"g.:"
+msgstr ""
+"Anda dapat mengatur opsi tambahan apa pun yang diterima SlackBuild di sini. "
+"Lihat berkas README masing-masing SlackBuild untuk daftar opsi tersebut. "
+"Spasi tidak diizinkan di dalam nama atau definisi opsi. Opsi harus "
+"dipisahkan dengan spasi, misalnya:"
+
+#: src/sourcery.ui:483
+msgid "_Edit"
+msgstr "_Edit"
+
+#: src/sourcery.ui:428
+msgid "_File"
+msgstr "Berkas"
+
+#: src/sourcery.ui:641
+msgid "_Help"
+msgstr "Bantuan"
+
+#: src/sourcery.ui:526
+msgid "_Package"
+msgstr "Paket"
+
+#: src/sourcery.ui:617
+msgid "_View"
+msgstr "Tampilan"
+
+#: src/sourcery.ui:1582
+msgid "translator-credits"
+msgstr "Arif Budiman <arifpedia@gmail.com>, 2026."
+
+#~ msgid "Not available"
+#~ msgstr "Tidak tersedia"

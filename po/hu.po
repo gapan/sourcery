@@ -1,7 +1,7 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
-# 
+#
 # Translators:
 # gapan <vlahavas@gmail.com>, 2011
 # Laszlo Dvornik <leveleim@yandex.com>, 2011
@@ -14,482 +14,533 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Salix\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2014-06-18 14:24+0300\n"
+"POT-Creation-Date: 2026-12-31 22:57+0200\n"
 "PO-Revision-Date: 2011-01-11 17:09+0000\n"
 "Last-Translator: Zoltán Siposs <zoltan.siposs@gmail.com>, 2016\n"
-"Language-Team: Hungarian (http://app.transifex.com/gapan/salix/language/hu/)\n"
+"Language-Team: Hungarian (http://app.transifex.com/gapan/salix/language/"
+"hu/)\n"
+"Language: hu\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: hu\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: src/sourcery.glade:18
-msgid ""
-"A graphical frontend to slapt-src, a utility to build and install packages "
-"from source using SlackBuilds and/or SLKBUILDs."
-msgstr "Grafikus segédprogram a slapt-src programhoz, segítségével lehetőség van a csomagok fordítására és telepítésére forrásból SlackBuild és/vagy SLKBUILD fájlok segítségével."
-
-#: src/sourcery.glade:696
-msgid "translator-credits"
-msgstr "Dvornik László <rezuri@zoho.com>\nPolonkai Péter <polesz@nedudu.hu>"
-
-#: src/sourcery.glade:724
-msgid "Add SlackBuild source"
-msgstr "SlackBuild forrás hozzáadása"
-
-#: src/sourcery.glade:792 src/sourcery.glade:1278
-msgid "SlackBuild source location:"
-msgstr "SlackBuild forrás helye:"
-
-#: src/sourcery.glade:835
-msgid "Update SlackBuild Cache?"
-msgstr "Frissíti a SlackBuild gyorsítótárat?"
-
-#: src/sourcery.glade:873
-msgid "Rebuild SlackBuild cache"
-msgstr "SlackBuild gyorsítótár újraépítése"
-
-#: src/sourcery.glade:898
-msgid ""
-"Configuration has changed. Do you want to rebuild the Slackbuild cache?"
-msgstr "A konfiguráció megváltozott. Újraépíti a SlackBuild gyorsítótárat?"
-
-#: src/sourcery.glade:918
-msgid "Updating..."
-msgstr "Frissítés..."
-
-#: src/sourcery.glade:971
-msgid "Updating SlackBuild cache..."
-msgstr "SlackBuild gyorsítótár frissítése..."
-
-#: src/sourcery.glade:1061
-msgid "Clearing working directory. Please wait..."
-msgstr "Munkakönyvtár törlése. Kis türelmet..."
-
-#: src/sourcery.glade:1097
-msgid "Missing dependency"
-msgstr "Hiányzó függőség"
-
-#: src/sourcery.glade:1136
-msgid "Try again"
-msgstr "Próbálja újra!"
-
-#: src/sourcery.glade:1210
-msgid "Edit SlackBuild source"
-msgstr "SlackBuild forrás szerkesztése"
-
-#: src/sourcery.glade:1321 src/sourcery.glade:2374
-msgid "Error"
-msgstr "Hiba"
-
-#: src/sourcery.glade:1387
-msgid ""
-"There was an error while updating the SlackBuild cache. Make sure you have "
-"configured all sources properly and that you have a working internet "
-"connection."
-msgstr "Hiba történt a SlackBuild gyorsítótár frissítése közben. Győződjön meg róla, hogy az összes forrás megfelelően be van állítva é van működő internet kapcsolata."
-
-#: src/sourcery.glade:1413
-msgid "Progress"
-msgstr "Folyamat"
-
-#: src/sourcery.glade:1465
-msgid "Overall progress"
-msgstr "Teljes folyamat"
-
-#: src/sourcery.glade:1509
-msgid ""
-"Please wait. This might take a while. Processing time varies, depending on "
-"the size and complexity of the software, from a few seconds to a few "
-"hours..."
-msgstr "Kis türelmet. Ez eltarthat egy ideig. A feldolgozási idő változó, függ a szoftver méretétől és összetettségétől, amely néhány másodperctől néhány óráig is eltarthat..."
-
-#: src/sourcery.glade:1526
-msgid "Getting SlackBuild information"
-msgstr "SlackBuild információk lekérése"
-
-#: src/sourcery.glade:1548
-msgid "Downloading SlackBuild information. Please wait..."
-msgstr "SlackBuild információk letöltése. Kis türelmet..."
-
-#: src/sourcery.glade:1575
-msgid "First run"
-msgstr "Első indítás"
-
-#: src/sourcery.glade:1612
-msgid "Create SlackBuild cache"
-msgstr "SlackBuild gyorsítótár létrehozása"
-
-#: src/sourcery.glade:1659
-msgid ""
-"It looks like this is the first time Sourcery is launched. The SlackBuild "
-"cache needs to be created first before Sourcery becomes useful. You will "
-"need a working internet connection to create the SlackBuild cache."
-msgstr "Ez az első Sourcery programindítás. A Sourcery használatának megkezdése előtt létre kell hozni a SlackBuild gyorsítótárat. A SlackBuild gyorsítótár létrehozásához szüksége lesz egy működő internet kapcsolatra."
-
-#: src/sourcery.glade:1685 src/sourcery.glade:3902
-msgid "Icon legend"
-msgstr "Ikonmagyarázat"
-
-#: src/sourcery.glade:1734
-msgid ""
-"<b>The following icons are used to indicate the current status of a "
-"SlackBuild:</b>"
-msgstr "<b> A következő ikonok jelölik a SlackBuild jelenlegi állapotát:</b>"
-
-#: src/sourcery.glade:1757
-msgid "Not installed"
-msgstr "Nincs telepítve"
-
-#: src/sourcery.glade:1770
-msgid "A package with this name is already installed"
-msgstr "Ezen a néven már van csomag telepítve"
-
-#: src/sourcery.glade:1785
-msgid "The package is going to be installed"
-msgstr "A csomag telepítve lesz"
-
-#: src/sourcery.glade:1800
-msgid ""
-"A package with this name is already installed and is going to be reinstalled"
-msgstr "Ezen a néven már van csomag telepítve és újra lesz telepítve"
-
-#: src/sourcery.glade:1815
-msgid "The package is going to be removed"
-msgstr "Ez a csomag el lesz távolítva"
-
-#: src/sourcery.glade:1900 src/sourcery.glade:3880
-msgid "SlackBuild logs"
-msgstr "SlackBuild naplók"
-
-#: src/sourcery.glade:2006 src/sourcery.glade:2396
-msgid "View log"
-msgstr "Napló megtekintése"
-
-#: src/sourcery.glade:2131
-msgid "<b>Name:</b>"
-msgstr "<b>Név:</b>"
-
-#: src/sourcery.glade:2140
-msgid "<b>Version:</b>"
-msgstr "<b>Verzió:</b>"
-
-#: src/sourcery.glade:2153
-msgid "<b>Source:</b>"
-msgstr "<b>Forrás:</b>"
-
-#: src/sourcery.glade:2167
-msgid "<b>Files:</b>"
-msgstr "<b>Fájlok:</b>"
-
-#: src/sourcery.glade:2180
-msgid "<b>Location:</b>"
-msgstr "<b>Hely:</b>"
-
-#: src/sourcery.glade:2248
-msgid "<b>Dependencies:</b>"
-msgstr "<b>Függőségek:</b>"
-
-#: src/sourcery.glade:2293
-msgid "General information"
-msgstr "Általános információ"
-
-#: src/sourcery.glade:2319 src/sourcery:1227
-msgid "Description"
-msgstr "Leírás"
-
-#: src/sourcery.glade:2351
-msgid "README file"
-msgstr "README fájl"
-
-#: src/sourcery.glade:2552
-msgid "Preferences"
-msgstr "Beállítások"
-
-#: src/sourcery.glade:2619
-msgid "<b>SlackBuild Sources</b>"
-msgstr "<b>SlackBuild források</b>"
-
-#: src/sourcery.glade:2634
-msgid ""
-"<i>Sources closer to the top have higher priority. You can rearrange the "
-"order by dragging.</i>"
-msgstr "<i>A fentebb levő források prioritása magasabb. Az elemek húzásával átrendezheti a sorrendet.</i>"
-
-#: src/sourcery.glade:2756
-msgid "Sources"
-msgstr "Források"
-
-#: src/sourcery.glade:2776
-msgid "<b>Source and package storage</b>"
-msgstr "<b>Forrás- és csomagtároló</b>"
-
-#: src/sourcery.glade:2805
-msgid "Clear working directory"
-msgstr "Munkakönyvtár törlése"
-
-#: src/sourcery.glade:2844
-msgid "Working Directory"
-msgstr "Munkakönyvtár"
-
-#: src/sourcery.glade:2857
-msgid "Resolve dependencies"
-msgstr "Függőségek feloldása"
-
-#: src/sourcery.glade:2875
-msgid ""
-"Dependency resolution is only available for the repositories that support "
-"it. SlackBuilds from SlackBuilds.org do not include any dependency "
-"information."
-msgstr "A függőségek feloldása csak az azt támogató tárolóknál érhető el. A SlackBuilds.org webhelyről származó SlackBuild fájlok nem tartalmaznak függőségi információkat."
-
-#: src/sourcery.glade:2907
-msgid "Dependencies"
-msgstr "Függőségek"
-
-#: src/sourcery.glade:3000
-msgid ""
-"You may set any extra options the SlackBuild accepts here. Consult each "
-"SlackBuild's README file for a list of those options. Spaces are not allowed"
-" inside option names or definitions. Options should be separated by spaces, "
-"e.g.:"
-msgstr "Itt beállíthat különféle további paramétereket amit a SlackBuild itt elfogad. Tekintse meg a SlackBuild README fájljait a lehetséges opciók listájáért. Szóközök nem engedélyezettek az opció nevein  vagy definicióin belül. A különböző opciókat viszont szóközzel kell elválasztani, pl.:"
-
-#: src/sourcery.glade:3055
-msgid "Pending tasks"
-msgstr "Függő feladatok"
-
-#: src/sourcery.glade:3149
-msgid "<b>Execute the following tasks?</b>"
-msgstr "<b>Végrehajtja a következő feladatokat?</b>"
-
-#: src/sourcery.glade:3163
-msgid ""
-"The following tasks are about to be performed. You can rearrange the "
-"processing order by dragging the items in the list."
-msgstr "A következő feladatok hamarosan végrehajtódnak. Átrendezheti a feldolgozás sorrendjét az elemek húzásával a listában."
-
-#: src/sourcery.glade:3244
-msgid "Working..."
-msgstr "Dolgozom..."
-
-#: src/sourcery.glade:3259
-msgid "Please wait."
-msgstr "Kérem várjon."
-
-#: src/sourcery.glade:3397 src/sourcery.glade:3400 src/sourcery.glade:3787
-msgid "Unmark"
-msgstr "Kijelölés törlése"
-
-#: src/sourcery.glade:3408 src/sourcery.glade:3411 src/sourcery.glade:3798
-msgid "Install"
-msgstr "Telepítés"
-
-#: src/sourcery.glade:3419 src/sourcery.glade:3422 src/sourcery.glade:3810
-msgid "Reinstall"
-msgstr "Újratelepítés"
-
-#: src/sourcery.glade:3430 src/sourcery.glade:3822
-msgid "Remove"
-msgstr "Eltávolítás"
-
-#: src/sourcery.glade:3440 src/sourcery.glade:3443 src/sourcery.glade:3834
-msgid "Set options"
-msgstr "Beállítási opciók"
-
-#: src/sourcery.glade:3457 src/sourcery.glade:3852
-msgid "Get information"
-msgstr "Információk lekérése"
-
-#: src/sourcery.glade:3469
-msgid "Canceled"
-msgstr "Megszakítva"
-
-#: src/sourcery.glade:3478
-msgid "Canceled. Some tasks may have already been completed."
-msgstr "Megszakítva. Egyes feladatok már elkészültek."
-
-#: src/sourcery.glade:3522
-msgid "Error parsing options"
-msgstr "Hiba az opciók értelmezésekor"
-
-#: src/sourcery.glade:3531
-msgid ""
-"There was an error while parsing options. Please make sure they are entered "
-"correctly."
-msgstr "Hiba történt az opciók értelmezésekor. Győződjön meg róla, hogy helyesen adta meg. "
-
-#: src/sourcery.glade:3558
-msgid "Completed tasks"
-msgstr "Elvégzett feladatok"
-
-#: src/sourcery.glade:3568
-msgid "All tasks have been executed succesfully."
-msgstr "Minden feladat sikeresen végrehajtódott."
-
-#: src/sourcery.glade:3621
-msgid "Error updating package list."
-msgstr "Hiba a csomaglista frissítése közben."
-
-#: src/sourcery.glade:3681
-msgid "_File"
-msgstr "_Fájl"
-
-#: src/sourcery.glade:3689 src/sourcery.glade:3940
-msgid "Update"
-msgstr "Frissítés"
-
-#: src/sourcery.glade:3692 src/sourcery.glade:3939
-msgid "Update local SlackBuild cache"
-msgstr "Helyi SlackBuild gyorsítótár frissítése"
-
-#: src/sourcery.glade:3701 src/sourcery.glade:3956
-msgid "Execute"
-msgstr "Futtatás"
-
-#: src/sourcery.glade:3736
-msgid "_Edit"
-msgstr "S_zerkesztés"
-
-#: src/sourcery.glade:3744
-msgid "Unmark all"
-msgstr "Minden kijelölés törlése"
-
-#: src/sourcery.glade:3779
-msgid "_Package"
-msgstr "_Csomag"
-
-#: src/sourcery.glade:3870
-msgid "_View"
-msgstr "_Nézet"
-
-#: src/sourcery.glade:3894
-msgid "_Help"
-msgstr "_Súgó"
-
-#: src/sourcery.glade:3955
-msgid "Execute pending actions"
-msgstr "Függő műveletek végrehajtása"
-
-#: src/sourcery.glade:3998
-msgid "Search: "
-msgstr "Keresés: "
-
-#: src/sourcery:142
-msgid "No SlackBuilds found"
-msgstr "Nem található SlackBuild fájl"
-
-#: src/sourcery:144
-msgid "One SlackBuild found"
-msgstr "Egy SlackBuild fájl található"
-
-#: src/sourcery:146
-#, python-format
-msgid "%(num)i SlackBuilds found"
-msgstr "%(num)i SlackBuild fájl található"
-
-#: src/sourcery:150
-msgid "Could not retrieve SlackBuild data"
-msgstr "Nem lehet lekérni a SlackBuild adatokat"
-
-#: src/sourcery:354
-msgid "SlackBuild information for"
-msgstr "SlackBuild információ ehhez:"
-
-#: src/sourcery:362 src/sourcery:369
-msgid "Not available."
-msgstr "Nem érhető el."
-
-#: src/sourcery:422
-#, python-format
-msgid "%(pkg)s %(pkgver)s is going to be installed as a dependency"
-msgstr "%(pkg)s %(pkgver)s függőségként telepítve lesz"
-
-#: src/sourcery:432
-#, python-format
-msgid "%(pkg)s %(pkgver)s is going to be installed"
-msgstr "%(pkg)s %(pkgver)s telepítve lesz"
-
-#: src/sourcery:434
-#, python-format
-msgid "%(pkg)s %(pkgver)s is going to be reinstalled"
-msgstr "%(pkg)s %(pkgver)s újra lesz telepítve"
-
-#: src/sourcery:436
-#, python-format
-msgid "%(pkg)s %(pkgver)s is going to be removed"
-msgstr "%(pkg)s %(pkgver)s el lesz távolítva"
-
-#: src/sourcery:441
+#: src/sourcerylib/app.py:527
 #, python-format
 msgid ""
 "%(d)s appears to be a missing dependency and it is not available as a "
 "SlackBuild. Install it with GSlapt and try again. If you cannot find a "
 "package in GSlapt, you might have to disable dependencies or do some manual "
 "tweaking."
-msgstr "Úgy tűnik a következő függőség hiányzik: %(d)s. SlackBuildként nem érhető el. Telepítse a GSlapt használatával, majd próbálja újra. Ha a GSlapt-ban sem találja a csomagot, akkor vagy ki kell kapcsolni a függőségek kezelését, vagy manuálisan kell megoldania."
+msgstr ""
+"Úgy tűnik a következő függőség hiányzik: %(d)s. SlackBuildként nem érhető "
+"el. Telepítse a GSlapt használatával, majd próbálja újra. Ha a GSlapt-ban "
+"sem találja a csomagot, akkor vagy ki kell kapcsolni a függőségek kezelését, "
+"vagy manuálisan kell megoldania."
 
-#: src/sourcery:588 src/sourcery:1220
-msgid "Status"
-msgstr "Állapot"
+#: src/sourcerylib/app.py:203
+#, python-format
+msgid "%(num)i SlackBuilds found"
+msgstr "%(num)i SlackBuild fájl található"
 
-#: src/sourcery:651
+#: src/sourcerylib/app.py:545
+#, python-format
+msgid "%(pkg)s %(pkgver)s is going to be installed"
+msgstr "%(pkg)s %(pkgver)s telepítve lesz"
+
+#: src/sourcerylib/app.py:543
+#, python-format
+msgid "%(pkg)s %(pkgver)s is going to be installed as a dependency"
+msgstr "%(pkg)s %(pkgver)s függőségként telepítve lesz"
+
+#: src/sourcerylib/app.py:547
+#, python-format
+msgid "%(pkg)s %(pkgver)s is going to be reinstalled"
+msgstr "%(pkg)s %(pkgver)s újra lesz telepítve"
+
+#: src/sourcerylib/app.py:549
+#, python-format
+msgid "%(pkg)s %(pkgver)s is going to be removed"
+msgstr "%(pkg)s %(pkgver)s el lesz távolítva"
+
+#: src/sourcery.ui:4012
+msgid "<b>Dependencies:</b>"
+msgstr "<b>Függőségek:</b>"
+
+#: src/sourcery.ui:3743
+msgid "<b>Execute the following tasks?</b>"
+msgstr "<b>Végrehajtja a következő feladatokat?</b>"
+
+#: src/sourcery.ui:3937
+msgid "<b>Files:</b>"
+msgstr "<b>Fájlok:</b>"
+
+#: src/sourcery.ui:3951
+msgid "<b>Location:</b>"
+msgstr "<b>Hely:</b>"
+
+#: src/sourcery.ui:3898
+msgid "<b>Name:</b>"
+msgstr "<b>Név:</b>"
+
+#: src/sourcery.ui:2997
+msgid "<b>SlackBuild Sources</b>"
+msgstr "<b>SlackBuild források</b>"
+
+#: src/sourcery.ui:3161
+msgid "<b>Source and package storage</b>"
+msgstr "<b>Forrás- és csomagtároló</b>"
+
+#: src/sourcery.ui:3924
+msgid "<b>Source:</b>"
+msgstr "<b>Forrás:</b>"
+
+#: src/sourcery.ui:59
+msgid ""
+"<b>The following icons are used to indicate the current status of a "
+"SlackBuild:</b>"
+msgstr "<b> A következő ikonok jelölik a SlackBuild jelenlegi állapotát:</b>"
+
+#: src/sourcery.ui:3911
+msgid "<b>Version:</b>"
+msgstr "<b>Verzió:</b>"
+
+#: src/sourcery.ui:3012
+msgid ""
+"<i>Sources closer to the top have higher priority. You can rearrange the "
+"order by dragging.</i>"
+msgstr ""
+"<i>A fentebb levő források prioritása magasabb. Az elemek húzásával "
+"átrendezheti a sorrendet.</i>"
+
+#: sourcery.desktop.in.h:2 sourcery-kde.desktop.in.h:2
+msgid "A graphical frontend to slapt-src"
+msgstr "Grafikus felület a slapt-src programhoz"
+
+#: src/sourcery.ui:904
+msgid ""
+"A graphical frontend to slapt-src, a utility to build and install packages "
+"from source using SlackBuilds and/or SLKBUILDs."
+msgstr ""
+"Grafikus segédprogram a slapt-src programhoz, segítségével lehetőség van a "
+"csomagok fordítására és telepítésére forrásból SlackBuild és/vagy SLKBUILD "
+"fájlok segítségével."
+
+#: src/sourcery.ui:95
+msgid "A package with this name is already installed"
+msgstr "Ezen a néven már van csomag telepítve"
+
+#: src/sourcery.ui:123
+msgid ""
+"A package with this name is already installed and is going to be reinstalled"
+msgstr "Ezen a néven már van csomag telepítve és újra lesz telepítve"
+
+#: src/sourcery.ui:3321
+msgid "Add SlackBuild source"
+msgstr "SlackBuild forrás hozzáadása"
+
+#: src/sourcery.ui:2819
+msgid "All tasks have been executed succesfully."
+msgstr "Minden feladat sikeresen végrehajtódott."
+
+#: src/sourcerylib/app.py:619 src/sourcerylib/app.py:658
+msgid "Build log for"
+msgstr "Fordítási napló ehhez:"
+
+#: src/sourcery.ui:2718
+msgid "Canceled"
+msgstr "Megszakítva"
+
+#: src/sourcery.ui:2727
+msgid "Canceled. Some tasks may have already been completed."
+msgstr "Megszakítva. Egyes feladatok már elkészültek."
+
+#: src/sourcery.ui:3189
+msgid "Clear working directory"
+msgstr "Munkakönyvtár törlése"
+
+#: src/sourcery.ui:3489
+msgid "Clearing working directory. Please wait..."
+msgstr "Munkakönyvtár törlése. Kis türelmet..."
+
+#: src/sourcerylib/app.py:576
+msgid "Compiling"
+msgstr "Fordítás"
+
+#: src/sourcery.ui:2809
+msgid "Completed tasks"
+msgstr "Elvégzett feladatok"
+
+#: src/sourcery.ui:1674
+msgid "Configuration has changed. Do you want to rebuild the Slackbuild cache?"
+msgstr "A konfiguráció megváltozott. Újraépíti a SlackBuild gyorsítótárat?"
+
+#: src/sourcerylib/app.py:197
+msgid "Could not retrieve SlackBuild data"
+msgstr "Nem lehet lekérni a SlackBuild adatokat"
+
+#: src/sourcery.ui:2209
+msgid "Create SlackBuild cache"
+msgstr "SlackBuild gyorsítótár létrehozása"
+
+#: src/sourcery.ui:3297
+msgid "Dependencies"
+msgstr "Függőségek"
+
+#: src/sourcery.ui:3263
+msgid ""
+"Dependency resolution is only available for the repositories that support "
+"it. SlackBuilds from SlackBuilds.org do not include any dependency "
+"information."
+msgstr ""
+"A függőségek feloldása csak az azt támogató tárolóknál érhető el. A "
+"SlackBuilds.org webhelyről származó SlackBuild fájlok nem tartalmaznak "
+"függőségi információkat."
+
+#: src/sourcery.ui:4101 src/sourcerylib/app.py:94
+msgid "Description"
+msgstr "Leírás"
+
+#: src/sourcery.ui:2143
+msgid "Downloading SlackBuild information. Please wait..."
+msgstr "SlackBuild információk letöltése. Kis türelmet..."
+
+#: src/sourcerylib/app.py:575
+msgid "Downloading source files for"
+msgstr "Forrásfájlok letöltése ehhez:"
+
+#: src/sourcery.ui:3524
+msgid "Edit SlackBuild source"
+msgstr "SlackBuild forrás szerkesztése"
+
+#: src/sourcery.ui:1898 src/sourcery.ui:2461
+msgid "Error"
+msgstr "Hiba"
+
+#: src/sourcery.ui:2772
+msgid "Error parsing options"
+msgstr "Hiba az opciók értelmezésekor"
+
+#: src/sourcerylib/app.py:655
+msgid "Error reading log file."
+msgstr "Hiba a naplófájl olvasása közben."
+
+#: src/sourcery.ui:2873
+msgid "Error updating package list."
+msgstr "Hiba a csomaglista frissítése közben."
+
+#: src/sourcery.ui:448 src/sourcery.ui:703
+msgid "Execute"
+msgstr "Futtatás"
+
+#: src/sourcery.ui:702
+msgid "Execute pending actions"
+msgstr "Függő műveletek végrehajtása"
+
+#: src/sourcery.ui:2171
+msgid "First run"
+msgstr "Első indítás"
+
+#: src/sourcery.ui:4074
+msgid "General information"
+msgstr "Általános információ"
+
+#: src/sourcery.ui:377 src/sourcery.ui:599
+msgid "Get information"
+msgstr "Információk lekérése"
+
+#: src/sourcery.ui:2120
+msgid "Getting SlackBuild information"
+msgstr "SlackBuild információk lekérése"
+
+#: src/sourcery.ui:8 src/sourcery.ui:649
+msgid "Icon legend"
+msgstr "Ikonmagyarázat"
+
+#: src/sourcery.ui:328 src/sourcery.ui:331 src/sourcery.ui:545
+msgid "Install"
+msgstr "Telepítés"
+
+#: src/sourcery.ui:2254
+msgid ""
+"It looks like this is the first time Sourcery is launched. The SlackBuild "
+"cache needs to be created first before Sourcery becomes useful. You will "
+"need a working internet connection to create the SlackBuild cache."
+msgstr ""
+"Ez az első Sourcery programindítás. A Sourcery használatának megkezdése "
+"előtt létre kell hozni a SlackBuild gyorsítótárat. A SlackBuild gyorsítótár "
+"létrehozásához szüksége lesz egy működő internet kapcsolatra."
+
+#: src/sourcery.ui:1785
+msgid "Missing dependency"
+msgstr "Hiányzó függőség"
+
+#: src/sourcerylib/app.py:93 src/sourcerylib/app.py:95
+msgid "Name"
+msgstr "Név"
+
+#: src/sourcerylib/app.py:199
+msgid "No SlackBuilds found"
+msgstr "Nem található SlackBuild fájl"
+
+#: src/sourcerylib/app.py:463 src/sourcerylib/app.py:466
+msgid "Not available."
+msgstr "Nem érhető el."
+
+#: src/sourcery.ui:81
+msgid "Not installed"
+msgstr "Nincs telepítve"
+
+#: src/sourcerylib/app.py:201
+msgid "One SlackBuild found"
+msgstr "Egy SlackBuild fájl található"
+
+#: src/sourcery.ui:2046
+msgid "Overall progress"
+msgstr "Teljes folyamat"
+
+#: src/sourcery.ui:3647
+msgid "Pending tasks"
+msgstr "Függő feladatok"
+
+#: src/sourcery.ui:2711
+msgid "Please wait."
+msgstr "Kérem várjon."
+
+#: src/sourcery.ui:2091
+msgid ""
+"Please wait. This might take a while. Processing time varies, depending on "
+"the size and complexity of the software, from a few seconds to a few hours..."
+msgstr ""
+"Kis türelmet. Ez eltarthat egy ideig. A feldolgozási idő változó, függ a "
+"szoftver méretétől és összetettségétől, amely néhány másodperctől néhány "
+"óráig is eltarthat..."
+
+#: src/sourcery.ui:2924
+msgid "Preferences"
+msgstr "Beállítások"
+
+#: src/sourcery.ui:1992
+msgid "Progress"
+msgstr "Folyamat"
+
+#: src/sourcery.ui:4132
+msgid "README file"
+msgstr "README fájl"
+
+#: src/sourcery.ui:1650
+msgid "Rebuild SlackBuild cache"
+msgstr "SlackBuild gyorsítótár újraépítése"
+
+#: src/sourcery.ui:339 src/sourcery.ui:342 src/sourcery.ui:557
+msgid "Reinstall"
+msgstr "Újratelepítés"
+
+#: src/sourcery.ui:350 src/sourcery.ui:569
+msgid "Remove"
+msgstr "Eltávolítás"
+
+#: src/sourcerylib/app.py:577
+msgid "Removing"
+msgstr "Eltávolítás"
+
+#: src/sourcery.ui:3246
+msgid "Resolve dependencies"
+msgstr "Függőségek feloldása"
+
+#: src/sourcery.ui:744
+msgid "Search: "
+msgstr "Keresés: "
+
+#: src/sourcery.ui:360 src/sourcery.ui:363 src/sourcery.ui:581
+msgid "Set options"
+msgstr "Beállítási opciók"
+
+#: src/sourcerylib/app.py:478
 #, python-format
 msgid "Set options for %(pkg)s %(ver)s"
 msgstr "Beállítási opciók ehhez: %(pkg)s %(ver)s"
 
-#: src/sourcery:819 src/sourcery:945 src/sourcery:995
-msgid "Build log for"
-msgstr "Fordítási napló ehhez:"
+#: src/sourcerylib/app.py:457
+msgid "SlackBuild information for"
+msgstr "SlackBuild információ ehhez:"
 
-#: src/sourcery:867 src/sourcery:875
-msgid "Downloading source files for"
-msgstr "Forrásfájlok letöltése ehhez:"
+#: src/sourcery.ui:627 src/sourcery.ui:2282
+msgid "SlackBuild logs"
+msgstr "SlackBuild naplók"
 
-#: src/sourcery:872 src/sourcery:880
-msgid "Compiling"
-msgstr "Fordítás"
-
-#: src/sourcery:883
-msgid "Removing"
-msgstr "Eltávolítás"
-
-#: src/sourcery:903
-#, python-format
-msgid ""
-"There was an error while compiling %(pkg)s %(pkgver)s. All pending actions "
-"will be purged from the processing queue. You can review the log file for "
-"any errors during compiling."
-msgstr "%(pkg)s %(pkgver)s csomag fordításakor hiba történt. Minden függő művelet el lesz távolítva a feldolgozási sorból. Megtekintheti a naplófájlt a fordítás közbeni hibák elemzéséhez."
-
-#: src/sourcery:910
-#, python-format
-msgid ""
-"There was an error while downloading source files for %(pkg)s %(pkgver)s. "
-"All pending actions will be purged from the processing queue."
-msgstr "%(pkg)s %(pkgver)s csomag forrásfájljainak letöltésekor hiba történt. Minden függő művelet el lesz távolítva a feldolgozási sorból."
-
-#: src/sourcery:955
-msgid "Not available"
-msgstr "Nem érhető el"
-
-#: src/sourcery:1006
-msgid "Error reading log file."
-msgstr "Hiba a naplófájl olvasása közben."
-
-#: src/sourcery:1223 src/sourcery:1390
-msgid "Name"
-msgstr "Név"
-
-#: src/sourcery:1225 src/sourcery:1391
-msgid "Version"
-msgstr "Verzió"
+#: src/sourcery.ui:3390 src/sourcery.ui:3593
+msgid "SlackBuild source location:"
+msgstr "SlackBuild forrás helye:"
 
 #: sourcery.desktop.in.h:1 sourcery-kde.desktop.in.h:1
 msgid "Sourcery SlackBuild Manager"
 msgstr "Sourcery SlackBuild-kezelő"
 
-#: sourcery.desktop.in.h:2 sourcery-kde.desktop.in.h:2
-msgid "A graphical frontend to slapt-src"
-msgstr "Grafikus felület a slapt-src programhoz"
+#: src/sourcery.ui:3137
+msgid "Sources"
+msgstr "Források"
+
+#: src/sourcerylib/app.py:93
+msgid "Status"
+msgstr "Állapot"
+
+#: src/sourcery.ui:3757
+msgid ""
+"The following tasks are about to be performed. You can rearrange the "
+"processing order by dragging the items in the list."
+msgstr ""
+"A következő feladatok hamarosan végrehajtódnak. Átrendezheti a feldolgozás "
+"sorrendjét az elemek húzásával a listában."
+
+#: src/sourcery.ui:109
+msgid "The package is going to be installed"
+msgstr "A csomag telepítve lesz"
+
+#: src/sourcery.ui:137
+msgid "The package is going to be removed"
+msgstr "Ez a csomag el lesz távolítva"
+
+#: src/sourcerylib/app.py:764
+msgid "There was an error while clearing the cache."
+msgstr "Hiba történt a gyorsítótár törlése közben."
+
+#: src/sourcerylib/app.py:612
+#, python-format
+msgid ""
+"There was an error while compiling %(pkg)s %(pkgver)s. All pending actions "
+"will be purged from the processing queue. You can review the log file for "
+"any errors during compiling."
+msgstr ""
+"%(pkg)s %(pkgver)s csomag fordításakor hiba történt. Minden függő művelet el "
+"lesz távolítva a feldolgozási sorból. Megtekintheti a naplófájlt a fordítás "
+"közbeni hibák elemzéséhez."
+
+#: src/sourcerylib/app.py:611
+#, python-format
+msgid ""
+"There was an error while downloading source files for %(pkg)s %(pkgver)s. "
+"All pending actions will be purged from the processing queue."
+msgstr ""
+"%(pkg)s %(pkgver)s csomag forrásfájljainak letöltésekor hiba történt. Minden "
+"függő művelet el lesz távolítva a feldolgozási sorból."
+
+#: src/sourcerylib/app.py:530
+msgid "There was an error while looking for dependencies."
+msgstr "Hiba történt a függőségek keresése közben."
+
+#: src/sourcery.ui:2781
+msgid ""
+"There was an error while parsing options. Please make sure they are entered "
+"correctly."
+msgstr ""
+"Hiba történt az opciók értelmezésekor. Győződjön meg róla, hogy helyesen "
+"adta meg. "
+
+#: src/sourcerylib/app.py:613
+#, python-format
+msgid ""
+"There was an error while removing %(pkg)s %(pkgver)s. All pending actions "
+"will be purged from the processing queue."
+msgstr ""
+"%(pkg)s %(pkgver)s csomag eltávolításakor hiba történt. Minden függő művelet "
+"el lesz távolítva a feldolgozási sorból."
+
+#: src/sourcery.ui:1965
+msgid ""
+"There was an error while updating the SlackBuild cache. Make sure you have "
+"configured all sources properly and that you have a working internet "
+"connection."
+msgstr ""
+"Hiba történt a SlackBuild gyorsítótár frissítése közben. Győződjön meg róla, "
+"hogy az összes forrás megfelelően be van állítva é van működő internet "
+"kapcsolata."
+
+#: src/sourcery.ui:1825
+msgid "Try again"
+msgstr "Próbálja újra!"
+
+#: src/sourcery.ui:317 src/sourcery.ui:320 src/sourcery.ui:534
+msgid "Unmark"
+msgstr "Kijelölés törlése"
+
+#: src/sourcery.ui:491
+msgid "Unmark all"
+msgstr "Minden kijelölés törlése"
+
+#: src/sourcery.ui:436 src/sourcery.ui:687
+msgid "Update"
+msgstr "Frissítés"
+
+#: src/sourcery.ui:1611
+msgid "Update SlackBuild Cache?"
+msgstr "Frissíti a SlackBuild gyorsítótárat?"
+
+#: src/sourcery.ui:439 src/sourcery.ui:686
+msgid "Update local SlackBuild cache"
+msgstr "Helyi SlackBuild gyorsítótár frissítése"
+
+#: src/sourcery.ui:1750
+msgid "Updating SlackBuild cache..."
+msgstr "SlackBuild gyorsítótár frissítése..."
+
+#: src/sourcery.ui:1695
+msgid "Updating..."
+msgstr "Frissítés..."
+
+#: src/sourcerylib/app.py:94 src/sourcerylib/app.py:95
+msgid "Version"
+msgstr "Verzió"
+
+#: src/sourcery.ui:2393 src/sourcery.ui:2484
+msgid "View log"
+msgstr "Napló megtekintése"
+
+#: src/sourcery.ui:3228
+msgid "Working Directory"
+msgstr "Munkakönyvtár"
+
+#: src/sourcery.ui:2695
+msgid "Working..."
+msgstr "Dolgozom..."
+
+#: src/sourcery.ui:2641
+msgid ""
+"You may set any extra options the SlackBuild accepts here. Consult each "
+"SlackBuild's README file for a list of those options. Spaces are not allowed "
+"inside option names or definitions. Options should be separated by spaces, e."
+"g.:"
+msgstr ""
+"Itt beállíthat különféle további paramétereket amit a SlackBuild itt "
+"elfogad. Tekintse meg a SlackBuild README fájljait a lehetséges opciók "
+"listájáért. Szóközök nem engedélyezettek az opció nevein  vagy definicióin "
+"belül. A különböző opciókat viszont szóközzel kell elválasztani, pl.:"
+
+#: src/sourcery.ui:483
+msgid "_Edit"
+msgstr "S_zerkesztés"
+
+#: src/sourcery.ui:428
+msgid "_File"
+msgstr "_Fájl"
+
+#: src/sourcery.ui:641
+msgid "_Help"
+msgstr "_Súgó"
+
+#: src/sourcery.ui:526
+msgid "_Package"
+msgstr "_Csomag"
+
+#: src/sourcery.ui:617
+msgid "_View"
+msgstr "_Nézet"
+
+#: src/sourcery.ui:1582
+msgid "translator-credits"
+msgstr ""
+"Dvornik László <rezuri@zoho.com>\n"
+"Polonkai Péter <polesz@nedudu.hu>"
+
+#~ msgid "Not available"
+#~ msgstr "Nem érhető el"
