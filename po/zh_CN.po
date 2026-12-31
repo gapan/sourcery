@@ -1,0 +1,488 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# 
+# Translators:
+msgid ""
+msgstr ""
+"Project-Id-Version: Salix\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2014-06-18 14:24+0300\n"
+"PO-Revision-Date: 2011-01-11 17:09+0000\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: Chinese (China) (http://app.transifex.com/gapan/salix/language/zh_CN/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_CN\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: src/sourcery.glade:18
+msgid ""
+"A graphical frontend to slapt-src, a utility to build and install packages "
+"from source using SlackBuilds and/or SLKBUILDs."
+msgstr "此程序为slapt-src 的图形前端，是一个使用 SlackBuilds 和/或 SLKBUILD从源代码构建和安装软件包的软件。"
+
+#: src/sourcery.glade:696
+msgid "translator-credits"
+msgstr "翻译致谢"
+
+#: src/sourcery.glade:724
+msgid "Add SlackBuild source"
+msgstr "添加来自SlackBuild的软件源"
+
+#: src/sourcery.glade:792 src/sourcery.glade:1278
+msgid "SlackBuild source location:"
+msgstr "SlackBuild软件源位置："
+
+#: src/sourcery.glade:835
+msgid "Update SlackBuild Cache?"
+msgstr "现在更新SlackBuild脚本缓存吗？"
+
+#: src/sourcery.glade:873
+msgid "Rebuild SlackBuild cache"
+msgstr "重新构建SlackBuild脚本缓存"
+
+#: src/sourcery.glade:898
+msgid ""
+"Configuration has changed. Do you want to rebuild the Slackbuild cache?"
+msgstr "配置已更改。您想重新构建Slackbuild脚本缓存吗？"
+
+#: src/sourcery.glade:918
+msgid "Updating..."
+msgstr "正在更新......"
+
+#: src/sourcery.glade:971
+msgid "Updating SlackBuild cache..."
+msgstr "正在更新SlackBuilds脚本缓存......"
+
+#: src/sourcery.glade:1061
+msgid "Clearing working directory. Please wait..."
+msgstr "正在清理工作路径，请稍等片刻......"
+
+#: src/sourcery.glade:1097
+msgid "Missing dependency"
+msgstr "缺少依赖项"
+
+#: src/sourcery.glade:1136
+msgid "Try again"
+msgstr "再次重试"
+
+#: src/sourcery.glade:1210
+msgid "Edit SlackBuild source"
+msgstr "编辑SlackBuild脚本源"
+
+#: src/sourcery.glade:1321 src/sourcery.glade:2374
+msgid "Error"
+msgstr "错误"
+
+#: src/sourcery.glade:1387
+msgid ""
+"There was an error while updating the SlackBuild cache. Make sure you have "
+"configured all sources properly and that you have a working internet "
+"connection."
+msgstr "更新 SlackBuild脚本缓存时出错。确保您已正确配置所有软件源并且请确保您的互联网连接正常。"
+
+#: src/sourcery.glade:1413
+msgid "Progress"
+msgstr "进度"
+
+#: src/sourcery.glade:1465
+msgid "Overall progress"
+msgstr "所有进度"
+
+#: src/sourcery.glade:1509
+msgid ""
+"Please wait. This might take a while. Processing time varies, depending on "
+"the size and complexity of the software, from a few seconds to a few "
+"hours..."
+msgstr "请稍等片刻，这可能需要一段时间。具体取决于软件的大小和复杂性，不同软件的处理时间各不相同。短的可能几秒钟，大项目可能高达几个小时......"
+
+#: src/sourcery.glade:1526
+msgid "Getting SlackBuild information"
+msgstr "获取有关SlackBuild的信息"
+
+#: src/sourcery.glade:1548
+msgid "Downloading SlackBuild information. Please wait..."
+msgstr "正在下载有关SlackBuild的信息，请稍等片刻......"
+
+#: src/sourcery.glade:1575
+msgid "First run"
+msgstr "首次运行"
+
+#: src/sourcery.glade:1612
+msgid "Create SlackBuild cache"
+msgstr "创建SlackBuild脚本缓存"
+
+#: src/sourcery.glade:1659
+msgid ""
+"It looks like this is the first time Sourcery is launched. The SlackBuild "
+"cache needs to be created first before Sourcery becomes useful. You will "
+"need a working internet connection to create the SlackBuild cache."
+msgstr "看起来这是你第一次启动Sourcery 。您需要先创建 SlackBuild 缓存才能让Sourcery在你的设备上变得有用。您将需要连通正常的互联网连接来创建 SlackBuild 脚本缓存。"
+
+#: src/sourcery.glade:1685 src/sourcery.glade:3902
+msgid "Icon legend"
+msgstr "Icon legend"
+
+#: src/sourcery.glade:1734
+msgid ""
+"<b>The following icons are used to indicate the current status of a "
+"SlackBuild:</b>"
+msgstr "<b>以下图标用于指示 SlackBuild 的当前状态：</b>"
+
+#: src/sourcery.glade:1757
+msgid "Not installed"
+msgstr "未下载"
+
+#: src/sourcery.glade:1770
+msgid "A package with this name is already installed"
+msgstr "一个已经被命名的软件包已经被安装"
+
+#: src/sourcery.glade:1785
+msgid "The package is going to be installed"
+msgstr "此软件包即将被安装"
+
+#: src/sourcery.glade:1800
+msgid ""
+"A package with this name is already installed and is going to be reinstalled"
+msgstr "一个被命名的软件包已经被安装，并且即将被重新安装"
+
+#: src/sourcery.glade:1815
+msgid "The package is going to be removed"
+msgstr "此软件包即将被移除"
+
+#: src/sourcery.glade:1900 src/sourcery.glade:3880
+msgid "SlackBuild logs"
+msgstr "SlackBuild脚本日志"
+
+#: src/sourcery.glade:2006 src/sourcery.glade:2396
+msgid "View log"
+msgstr "查看日志"
+
+#: src/sourcery.glade:2131
+msgid "<b>Name:</b>"
+msgstr "<b>名称：</b>"
+
+#: src/sourcery.glade:2140
+msgid "<b>Version:</b>"
+msgstr "<b>版本：</b>"
+
+#: src/sourcery.glade:2153
+msgid "<b>Source:</b>"
+msgstr "<b>软件源：</b>"
+
+#: src/sourcery.glade:2167
+msgid "<b>Files:</b>"
+msgstr "<b>文件：</b>"
+
+#: src/sourcery.glade:2180
+msgid "<b>Location:</b>"
+msgstr "<b>文件位置：</b>"
+
+#: src/sourcery.glade:2248
+msgid "<b>Dependencies:</b>"
+msgstr "<b>依赖项：</b>"
+
+#: src/sourcery.glade:2293
+msgid "General information"
+msgstr "一般信息"
+
+#: src/sourcery.glade:2319 src/sourcery:1227
+msgid "Description"
+msgstr "描述"
+
+#: src/sourcery.glade:2351
+msgid "README file"
+msgstr "README文件"
+
+#: src/sourcery.glade:2552
+msgid "Preferences"
+msgstr "偏好设置"
+
+#: src/sourcery.glade:2619
+msgid "<b>SlackBuild Sources</b>"
+msgstr "<b>SlackBuild脚本源</b>"
+
+#: src/sourcery.glade:2634
+msgid ""
+"<i>Sources closer to the top have higher priority. You can rearrange the "
+"order by dragging.</i>"
+msgstr "<i>越靠近顶部的源就有着越高的优先级，你可以通过拖拽手动调节软件源的顺序</i>"
+
+#: src/sourcery.glade:2756
+msgid "Sources"
+msgstr "软件源"
+
+#: src/sourcery.glade:2776
+msgid "<b>Source and package storage</b>"
+msgstr "<b>源和软件包存储</b>"
+
+#: src/sourcery.glade:2805
+msgid "Clear working directory"
+msgstr "清除工作目录"
+
+#: src/sourcery.glade:2844
+msgid "Working Directory"
+msgstr "工作目录"
+
+#: src/sourcery.glade:2857
+msgid "Resolve dependencies"
+msgstr "解决依赖项问题"
+
+#: src/sourcery.glade:2875
+msgid ""
+"Dependency resolution is only available for the repositories that support "
+"it. SlackBuilds from SlackBuilds.org do not include any dependency "
+"information."
+msgstr "依赖关系解析仅适用于支持它的软件仓库。请注意SlackBuilds.org 中的 SlackBuilds脚本不包含任何依赖项信息。"
+
+#: src/sourcery.glade:2907
+msgid "Dependencies"
+msgstr "依赖项"
+
+#: src/sourcery.glade:3000
+msgid ""
+"You may set any extra options the SlackBuild accepts here. Consult each "
+"SlackBuild's README file for a list of those options. Spaces are not allowed"
+" inside option names or definitions. Options should be separated by spaces, "
+"e.g.:"
+msgstr "您可以在此处设置 SlackBuild 脚本能够接受的任何额外选项。请参阅每个 SlackBuild脚本的自述文件以获取这些选项的列表。选项名称或定义域内不允许有空格。但是不同选项间应以空格分隔，例如："
+
+#: src/sourcery.glade:3055
+msgid "Pending tasks"
+msgstr "待办任务"
+
+#: src/sourcery.glade:3149
+msgid "<b>Execute the following tasks?</b>"
+msgstr "<b>确认执行以下任务？</b>"
+
+#: src/sourcery.glade:3163
+msgid ""
+"The following tasks are about to be performed. You can rearrange the "
+"processing order by dragging the items in the list."
+msgstr "以下待办事项即将被执行。您可以通过拖拽项目的方式手动更改列表中项目的执行顺序。"
+
+#: src/sourcery.glade:3244
+msgid "Working..."
+msgstr "正在执行......"
+
+#: src/sourcery.glade:3259
+msgid "Please wait."
+msgstr "请稍等片刻......"
+
+#: src/sourcery.glade:3397 src/sourcery.glade:3400 src/sourcery.glade:3787
+msgid "Unmark"
+msgstr "取消标记"
+
+#: src/sourcery.glade:3408 src/sourcery.glade:3411 src/sourcery.glade:3798
+msgid "Install"
+msgstr "安装"
+
+#: src/sourcery.glade:3419 src/sourcery.glade:3422 src/sourcery.glade:3810
+msgid "Reinstall"
+msgstr "卸载"
+
+#: src/sourcery.glade:3430 src/sourcery.glade:3822
+msgid "Remove"
+msgstr "移除"
+
+#: src/sourcery.glade:3440 src/sourcery.glade:3443 src/sourcery.glade:3834
+msgid "Set options"
+msgstr "配置选项"
+
+#: src/sourcery.glade:3457 src/sourcery.glade:3852
+msgid "Get information"
+msgstr "获取更多信息"
+
+#: src/sourcery.glade:3469
+msgid "Canceled"
+msgstr "已取消"
+
+#: src/sourcery.glade:3478
+msgid "Canceled. Some tasks may have already been completed."
+msgstr "该项目已取消，但是一部分任务已经在取消之前完成了。"
+
+#: src/sourcery.glade:3522
+msgid "Error parsing options"
+msgstr "错误的解析选项"
+
+#: src/sourcery.glade:3531
+msgid ""
+"There was an error while parsing options. Please make sure they are entered "
+"correctly."
+msgstr "在解析选项时产生了一个错误，请确认这些选项们是否被正确地输入。"
+
+#: src/sourcery.glade:3558
+msgid "Completed tasks"
+msgstr "已完成的任务"
+
+#: src/sourcery.glade:3568
+msgid "All tasks have been executed succesfully."
+msgstr "所有任务都已经成功被执行。"
+
+#: src/sourcery.glade:3621
+msgid "Error updating package list."
+msgstr "更新软件包列表时发生错误。"
+
+#: src/sourcery.glade:3681
+msgid "_File"
+msgstr "打开文件"
+
+#: src/sourcery.glade:3689 src/sourcery.glade:3940
+msgid "Update"
+msgstr "更新"
+
+#: src/sourcery.glade:3692 src/sourcery.glade:3939
+msgid "Update local SlackBuild cache"
+msgstr "更新本地的SlackBuild脚本缓存"
+
+#: src/sourcery.glade:3701 src/sourcery.glade:3956
+msgid "Execute"
+msgstr "执行"
+
+#: src/sourcery.glade:3736
+msgid "_Edit"
+msgstr "编辑"
+
+#: src/sourcery.glade:3744
+msgid "Unmark all"
+msgstr "取消标记所有项"
+
+#: src/sourcery.glade:3779
+msgid "_Package"
+msgstr "软件包"
+
+#: src/sourcery.glade:3870
+msgid "_View"
+msgstr "查看"
+
+#: src/sourcery.glade:3894
+msgid "_Help"
+msgstr "获取帮助"
+
+#: src/sourcery.glade:3955
+msgid "Execute pending actions"
+msgstr "执行待办事项"
+
+#: src/sourcery.glade:3998
+msgid "Search: "
+msgstr "查找： "
+
+#: src/sourcery:142
+msgid "No SlackBuilds found"
+msgstr "未找到SlackBuilds脚本"
+
+#: src/sourcery:144
+msgid "One SlackBuild found"
+msgstr "找到 1 个SlackBuilds脚本"
+
+#: src/sourcery:146
+#, python-format
+msgid "%(num)i SlackBuilds found"
+msgstr "找到 %(num)i 个SlackBuilds脚本"
+
+#: src/sourcery:150
+msgid "Could not retrieve SlackBuild data"
+msgstr "无法检索SlackBuild脚本数据"
+
+#: src/sourcery:354
+msgid "SlackBuild information for"
+msgstr "SlackBuild脚本信息"
+
+#: src/sourcery:362 src/sourcery:369
+msgid "Not available."
+msgstr "不可用。"
+
+#: src/sourcery:422
+#, python-format
+msgid "%(pkg)s %(pkgver)s is going to be installed as a dependency"
+msgstr "%(pkg)s %(pkgver)s 将作为一个依赖项被安装"
+
+#: src/sourcery:432
+#, python-format
+msgid "%(pkg)s %(pkgver)s is going to be installed"
+msgstr "%(pkg)s %(pkgver)s 即将被安装"
+
+#: src/sourcery:434
+#, python-format
+msgid "%(pkg)s %(pkgver)s is going to be reinstalled"
+msgstr "%(pkg)s %(pkgver)s 即将被重新安装"
+
+#: src/sourcery:436
+#, python-format
+msgid "%(pkg)s %(pkgver)s is going to be removed"
+msgstr "%(pkg)s %(pkgver)s 即将被从此设备上移除"
+
+#: src/sourcery:441
+#, python-format
+msgid ""
+"%(d)s appears to be a missing dependency and it is not available as a "
+"SlackBuild. Install it with GSlapt and try again. If you cannot find a "
+"package in GSlapt, you might have to disable dependencies or do some manual "
+"tweaking."
+msgstr "%(d)s 似乎缺少相应的依赖项，并且不能作为 SlackBuild脚本使用。请您使用 GSlapt 安装它并重试。如果您在 GSlapt 中也找不到指定的软件包，您可能必须禁用此依赖项或进行一些其他的手动调整。"
+
+#: src/sourcery:588 src/sourcery:1220
+msgid "Status"
+msgstr "状态"
+
+#: src/sourcery:651
+#, python-format
+msgid "Set options for %(pkg)s %(ver)s"
+msgstr "为 %(pkg)s %(ver)s 设置选项"
+
+#: src/sourcery:819 src/sourcery:945 src/sourcery:995
+msgid "Build log for"
+msgstr "建立日志"
+
+#: src/sourcery:867 src/sourcery:875
+msgid "Downloading source files for"
+msgstr "下载源文件"
+
+#: src/sourcery:872 src/sourcery:880
+msgid "Compiling"
+msgstr "编译"
+
+#: src/sourcery:883
+msgid "Removing"
+msgstr "移除"
+
+#: src/sourcery:903
+#, python-format
+msgid ""
+"There was an error while compiling %(pkg)s %(pkgver)s. All pending actions "
+"will be purged from the processing queue. You can review the log file for "
+"any errors during compiling."
+msgstr "编译 %(pkg)s %(pkgver)s 时出错。所有待办的的操作将从待办任务队列中清除。您可以查看日志文件以查看编译期间是否产生了任何错误。"
+
+#: src/sourcery:910
+#, python-format
+msgid ""
+"There was an error while downloading source files for %(pkg)s %(pkgver)s. "
+"All pending actions will be purged from the processing queue."
+msgstr "下载 %(pkg)s %(pkgver)s 的源文件时出错。所有待办的操作将从待办任务队列中清除。"
+
+#: src/sourcery:955
+msgid "Not available"
+msgstr "不可用"
+
+#: src/sourcery:1006
+msgid "Error reading log file."
+msgstr "读取日志文件时出错。"
+
+#: src/sourcery:1223 src/sourcery:1390
+msgid "Name"
+msgstr "名称"
+
+#: src/sourcery:1225 src/sourcery:1391
+msgid "Version"
+msgstr "版本"
+
+#: sourcery.desktop.in.h:1 sourcery-kde.desktop.in.h:1
+msgid "Sourcery SlackBuild Manager"
+msgstr "SlackBuild脚本管理器Sourcery"
+
+#: sourcery.desktop.in.h:2 sourcery-kde.desktop.in.h:2
+msgid "A graphical frontend to slapt-src"
+msgstr "是slapt-src的一个具有图形界面的前端平台"

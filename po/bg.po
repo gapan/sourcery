@@ -3,15 +3,15 @@
 # This file is distributed under the same license as the PACKAGE package.
 # 
 # Translators:
-# Georgi Georgiev <georgiev_1994@abv.bg>, 2016
+# Georgi Georgiev (RacerBG) <g.georgiev.shumen@gmail.com>, 2016
 msgid ""
 msgstr ""
 "Project-Id-Version: Salix\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2014-06-18 14:24+0300\n"
-"PO-Revision-Date: 2016-04-09 18:59+0000\n"
-"Last-Translator: Georgi Georgiev <georgiev_1994@abv.bg>\n"
-"Language-Team: Bulgarian (http://www.transifex.com/gapan/salix/language/bg/)\n"
+"PO-Revision-Date: 2011-01-11 17:09+0000\n"
+"Last-Translator: Georgi Georgiev (RacerBG) <g.georgiev.shumen@gmail.com>, 2016\n"
+"Language-Team: Bulgarian (http://app.transifex.com/gapan/salix/language/bg/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"

@@ -3,6 +3,7 @@
 # This file is distributed under the same license as the PACKAGE package.
 # 
 # Translators:
+# 🎈 BALLOON | FU-SEN, 2016
 # gapan <vlahavas@gmail.com>, 2011
 # tsuren <hydrangea_and_snail@hotmail.com>, 2015
 # tsuren <hydrangea_and_snail@hotmail.com>, 2012
@@ -12,9 +13,9 @@ msgstr ""
 "Project-Id-Version: Salix\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2014-06-18 14:24+0300\n"
-"PO-Revision-Date: 2015-08-19 09:31+0000\n"
-"Last-Translator: tsuren <hydrangea_and_snail@hotmail.com>\n"
-"Language-Team: Japanese (http://www.transifex.com/gapan/salix/language/ja/)\n"
+"PO-Revision-Date: 2011-01-11 17:09+0000\n"
+"Last-Translator: 🎈 BALLOON | FU-SEN, 2016\n"
+"Language-Team: Japanese (http://app.transifex.com/gapan/salix/language/ja/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -25,32 +26,32 @@ msgstr ""
 msgid ""
 "A graphical frontend to slapt-src, a utility to build and install packages "
 "from source using SlackBuilds and/or SLKBUILDs."
-msgstr "SlackBuildsを使用して、ソースからパッケージのビルドとインストールをするslapt- srcのグラフィカル·フロントエンドです。"
+msgstr "SlackBuilds を使用してソースからパッケージのビルドとインストールをするslapt-src のグラフィカル·フロントエンドです。"
 
 #: src/sourcery.glade:696
 msgid "translator-credits"
-msgstr "翻訳者"
+msgstr "BALLOON a.k.a. Fu-sen. (Keiichi SHIGA) <balloonakafusen+salix@gmail.com>\nその他"
 
 #: src/sourcery.glade:724
 msgid "Add SlackBuild source"
-msgstr "SlackBuildソースを追加する。"
+msgstr "SlackBuild ソースを追加"
 
 #: src/sourcery.glade:792 src/sourcery.glade:1278
 msgid "SlackBuild source location:"
-msgstr "SlackBuildソースのロケーション："
+msgstr "SlackBuild ソースの場所:"
 
 #: src/sourcery.glade:835
 msgid "Update SlackBuild Cache?"
-msgstr "SlackBuildのキャッシュをアップデートしますか？"
+msgstr "SlackBuild のキャッシュを更新しますか？"
 
 #: src/sourcery.glade:873
 msgid "Rebuild SlackBuild cache"
-msgstr "SlackBuildのキャッシュを再構築する。"
+msgstr "SlackBuild のキャッシュを再構築"
 
 #: src/sourcery.glade:898
 msgid ""
 "Configuration has changed. Do you want to rebuild the Slackbuild cache?"
-msgstr "設定が変更されています。Slackbuildキャッシュを再構築しますか？"
+msgstr "設定が変更されています。Slackbuild キャッシュを再構築しますか？"
 
 #: src/sourcery.glade:918
 msgid "Updating..."
@@ -58,7 +59,7 @@ msgstr "更新中..."
 
 #: src/sourcery.glade:971
 msgid "Updating SlackBuild cache..."
-msgstr "SlackBuildキャッシュを更新中..."
+msgstr "SlackBuild キャッシュを更新中..."
 
 #: src/sourcery.glade:1061
 msgid "Clearing working directory. Please wait..."
@@ -66,15 +67,15 @@ msgstr "作業ディレクトリを空にします。しばらくお待ちくだ
 
 #: src/sourcery.glade:1097
 msgid "Missing dependency"
-msgstr "欠けています依存関係のあるパッケージ"
+msgstr "依存パッケージに問題があります"
 
 #: src/sourcery.glade:1136
 msgid "Try again"
-msgstr "もう一度試してください。"
+msgstr "再度試してください"
 
 #: src/sourcery.glade:1210
 msgid "Edit SlackBuild source"
-msgstr "SlackBuildソースを変更する。"
+msgstr "SlackBuild ソースの編集"
 
 #: src/sourcery.glade:1321 src/sourcery.glade:2374
 msgid "Error"
@@ -85,7 +86,7 @@ msgid ""
 "There was an error while updating the SlackBuild cache. Make sure you have "
 "configured all sources properly and that you have a working internet "
 "connection."
-msgstr "SlackBuildのキャッシュを更新している間にエラーが発生しました。インターネットの接続、ソースの設定を確認してください。"
+msgstr "SlackBuild のキャッシュ更新中にエラーが発生しました。 すべてのソースを正しく設定し、インターネットに接続していることを確認してください。"
 
 #: src/sourcery.glade:1413
 msgid "Progress"
@@ -100,30 +101,30 @@ msgid ""
 "Please wait. This might take a while. Processing time varies, depending on "
 "the size and complexity of the software, from a few seconds to a few "
 "hours..."
-msgstr "しばらくお待ちください。しばらく時間がかかる場合があります。処理時間は数時間、数秒からと、サイズおよびソフトの複雑さによって異なります..."
+msgstr "しばらくお待ちください。 これには時間がかかることがあります。 処理時間は、ソフトウェアのサイズと複雑さに応じて、数秒から数時間までさまざまです..."
 
 #: src/sourcery.glade:1526
 msgid "Getting SlackBuild information"
-msgstr "SlackBuildの情報を取得"
+msgstr "SlackBuild の情報を取得"
 
 #: src/sourcery.glade:1548
 msgid "Downloading SlackBuild information. Please wait..."
-msgstr "SlackBuildの情報をダウンロードしています。しばらくお待ちください..."
+msgstr "SlackBuild の情報をダウンロードしています。しばらくお待ちください..."
 
 #: src/sourcery.glade:1575
 msgid "First run"
-msgstr "初実行"
+msgstr "はじめての実行"
 
 #: src/sourcery.glade:1612
 msgid "Create SlackBuild cache"
-msgstr "SlackBuildのキャッシュを作成する"
+msgstr "SlackBuild のキャッシュを作成する"
 
 #: src/sourcery.glade:1659
 msgid ""
 "It looks like this is the first time Sourcery is launched. The SlackBuild "
 "cache needs to be created first before Sourcery becomes useful. You will "
 "need a working internet connection to create the SlackBuild cache."
-msgstr "Sourceryの初起動のようです。 Sourceryを使用するには、SlackBuildのキャッシュをまず最初に作成する必要があります。そのためには、インターネット接続が必要です。"
+msgstr "Sourcery ははじめて起動されたようです。 Sourcery を動作させる前に SlackBuild キャッシュをまず作成する必要があります。 SlackBuild キャッシュを作成するには、インターネットに接続している必要があります。"
 
 #: src/sourcery.glade:1685 src/sourcery.glade:3902
 msgid "Icon legend"
@@ -133,7 +134,7 @@ msgstr "アイコンの凡例"
 msgid ""
 "<b>The following icons are used to indicate the current status of a "
 "SlackBuild:</b>"
-msgstr "<b>次のアイコンは、SlackBuildの現在のステータスを表示しています：</b>"
+msgstr "<b>次のアイコンは SlackBuild の現状態を示すために使用されます:</b>"
 
 #: src/sourcery.glade:1757
 msgid "Not installed"
@@ -141,7 +142,7 @@ msgstr "未インストール"
 
 #: src/sourcery.glade:1770
 msgid "A package with this name is already installed"
-msgstr "この名前を持つパッケージは、既にインストールされています"
+msgstr "この名前のパッケージは、既にインストールされています"
 
 #: src/sourcery.glade:1785
 msgid "The package is going to be installed"
@@ -150,7 +151,7 @@ msgstr "パッケージがインストールされます"
 #: src/sourcery.glade:1800
 msgid ""
 "A package with this name is already installed and is going to be reinstalled"
-msgstr "この名前を持つパッケージは既にインストールされていますから再インストールします"
+msgstr "この名前のパッケージは既にインストールされているため、再インストールされます"
 
 #: src/sourcery.glade:1815
 msgid "The package is going to be removed"
@@ -158,7 +159,7 @@ msgstr "パッケージが削除されます"
 
 #: src/sourcery.glade:1900 src/sourcery.glade:3880
 msgid "SlackBuild logs"
-msgstr "SlackBuildのログ"
+msgstr "SlackBuild のログ"
 
 #: src/sourcery.glade:2006 src/sourcery.glade:2396
 msgid "View log"
@@ -166,27 +167,27 @@ msgstr "ログを見る"
 
 #: src/sourcery.glade:2131
 msgid "<b>Name:</b>"
-msgstr "<b>名：</b>"
+msgstr "<b>名称:</b>"
 
 #: src/sourcery.glade:2140
 msgid "<b>Version:</b>"
-msgstr "<b>バージョン：</b>"
+msgstr "<b>バージョン:</b>"
 
 #: src/sourcery.glade:2153
 msgid "<b>Source:</b>"
-msgstr "<b>ソース：</b>"
+msgstr "<b>ソース:</b>"
 
 #: src/sourcery.glade:2167
 msgid "<b>Files:</b>"
-msgstr "<b>ファイル：</b>"
+msgstr "<b>ファイル:</b>"
 
 #: src/sourcery.glade:2180
 msgid "<b>Location:</b>"
-msgstr "<b>ロケーション：</b>"
+msgstr "<b>場所:</b>"
 
 #: src/sourcery.glade:2248
 msgid "<b>Dependencies:</b>"
-msgstr "<b>依存ファイル：</b>"
+msgstr "<b>依存:</b>"
 
 #: src/sourcery.glade:2293
 msgid "General information"
@@ -198,7 +199,7 @@ msgstr "概要"
 
 #: src/sourcery.glade:2351
 msgid "README file"
-msgstr "READMEファイル"
+msgstr "README ファイル"
 
 #: src/sourcery.glade:2552
 msgid "Preferences"
@@ -206,13 +207,13 @@ msgstr "設定"
 
 #: src/sourcery.glade:2619
 msgid "<b>SlackBuild Sources</b>"
-msgstr "<b>SlackBuildソース</b>"
+msgstr "<b>SlackBuild ソース</b>"
 
 #: src/sourcery.glade:2634
 msgid ""
 "<i>Sources closer to the top have higher priority. You can rearrange the "
 "order by dragging.</i>"
-msgstr "<i>トップに近いソースは、優先順位が高いということです。ドラッグして順序を並べ替えることができます。</i>"
+msgstr "<i>先頭に近いソースが優先されます。 ドラッグすることで順序を並べ替えることができます。</i>"
 
 #: src/sourcery.glade:2756
 msgid "Sources"
@@ -224,7 +225,7 @@ msgstr "<b>ソースとパッケージのストレージ</b>"
 
 #: src/sourcery.glade:2805
 msgid "Clear working directory"
-msgstr "作業ディレクトリを空にする。"
+msgstr "作業ディレクトリを空にする"
 
 #: src/sourcery.glade:2844
 msgid "Working Directory"
@@ -232,18 +233,18 @@ msgstr "作業ディレクトリ"
 
 #: src/sourcery.glade:2857
 msgid "Resolve dependencies"
-msgstr "依存ファイルの処理"
+msgstr "依存関係の解決"
 
 #: src/sourcery.glade:2875
 msgid ""
 "Dependency resolution is only available for the repositories that support "
 "it. SlackBuilds from SlackBuilds.org do not include any dependency "
 "information."
-msgstr "依存ファイルの処理は、サポートされているリポジトリでのみ使用可能です。 SlackBuilds.orgのSlackBuildsはすべて依存ファイルの情報が含まれていません。"
+msgstr "依存関係の解決は、それをサポートするリポジトリでのみ使用可能です。  SlackBuilds.org の SlackBuild には依存関係の情報は含まれていません。"
 
 #: src/sourcery.glade:2907
 msgid "Dependencies"
-msgstr "依存パッケージ"
+msgstr "依存"
 
 #: src/sourcery.glade:3000
 msgid ""
@@ -251,7 +252,7 @@ msgid ""
 "SlackBuild's README file for a list of those options. Spaces are not allowed"
 " inside option names or definitions. Options should be separated by spaces, "
 "e.g.:"
-msgstr "SlackBuildを使ってエキストラのオプションを設定することができます。オプションの設定リストについては、READMEファイルを参照してください。空白は、ひとつひとつのオプションを分ける時以外に使用することは、できません。例："
+msgstr "SlackBuild がここで受け入れる追加オプションを設定することができます。 これらのオプションの一覧については、各 SlackBuild の README ファイルを参照してください。 オプション名や定義の中にスペースを入れることはできません。 オプションはスペースで区切る必要があります。例："
 
 #: src/sourcery.glade:3055
 msgid "Pending tasks"
@@ -265,11 +266,11 @@ msgstr "<b>次のタスクを実行しますか？</b>"
 msgid ""
 "The following tasks are about to be performed. You can rearrange the "
 "processing order by dragging the items in the list."
-msgstr "リストされているタスクが実行されます。リスト内の項目をドラッグして、処理順序を並べ替えることができます。"
+msgstr "次のタスクが実行されようとしています。 リスト内の項目をドラッグすると、処理順序を並べ替えることができます。"
 
 #: src/sourcery.glade:3244
 msgid "Working..."
-msgstr "作業中"
+msgstr "作業中..."
 
 #: src/sourcery.glade:3259
 msgid "Please wait."
@@ -297,7 +298,7 @@ msgstr "オプション設定"
 
 #: src/sourcery.glade:3457 src/sourcery.glade:3852
 msgid "Get information"
-msgstr "情報を入手する"
+msgstr "情報を取得"
 
 #: src/sourcery.glade:3469
 msgid "Canceled"
@@ -305,21 +306,21 @@ msgstr "キャンセルしました"
 
 #: src/sourcery.glade:3478
 msgid "Canceled. Some tasks may have already been completed."
-msgstr "キャンセルされました。タスクのいくらかは、既に完了している可能性があります。"
+msgstr "キャンセルされました。 いくつかのタスクは既に完了しているかもしれません。"
 
 #: src/sourcery.glade:3522
 msgid "Error parsing options"
-msgstr "オプションのパーシング·エラー"
+msgstr "オプション解析エラー"
 
 #: src/sourcery.glade:3531
 msgid ""
 "There was an error while parsing options. Please make sure they are entered "
 "correctly."
-msgstr "オプションのパーシング中にエラーが、発生しました。オプションがちゃんと設定されているか確認してください。"
+msgstr "オプションの解析中にエラーが発生しました。オプションがちゃんと設定されているか確認してください。"
 
 #: src/sourcery.glade:3558
 msgid "Completed tasks"
-msgstr "完了したタスク"
+msgstr "タスクは完了しました"
 
 #: src/sourcery.glade:3568
 msgid "All tasks have been executed succesfully."
@@ -331,7 +332,7 @@ msgstr "パッケージリストの更新中にエラーが発生しました。
 
 #: src/sourcery.glade:3681
 msgid "_File"
-msgstr "_File"
+msgstr "ファイル(_F)"
 
 #: src/sourcery.glade:3689 src/sourcery.glade:3940
 msgid "Update"
@@ -339,7 +340,7 @@ msgstr "更新"
 
 #: src/sourcery.glade:3692 src/sourcery.glade:3939
 msgid "Update local SlackBuild cache"
-msgstr "ローカルのSlackBuildキャッシュを更新する"
+msgstr "ローカル SlackBuild キャッシュを更新"
 
 #: src/sourcery.glade:3701 src/sourcery.glade:3956
 msgid "Execute"
@@ -347,7 +348,7 @@ msgstr "実行"
 
 #: src/sourcery.glade:3736
 msgid "_Edit"
-msgstr "_Edit"
+msgstr "編集(_E)"
 
 #: src/sourcery.glade:3744
 msgid "Unmark all"
@@ -355,15 +356,15 @@ msgstr "すべてのマークを外す"
 
 #: src/sourcery.glade:3779
 msgid "_Package"
-msgstr "_Package"
+msgstr "パッケージ(_P)"
 
 #: src/sourcery.glade:3870
 msgid "_View"
-msgstr "_View"
+msgstr "表示(_V)"
 
 #: src/sourcery.glade:3894
 msgid "_Help"
-msgstr "_Help"
+msgstr "ヘルプ(_H)"
 
 #: src/sourcery.glade:3955
 msgid "Execute pending actions"
@@ -375,11 +376,11 @@ msgstr "検索："
 
 #: src/sourcery:142
 msgid "No SlackBuilds found"
-msgstr "SlackBuildsが見つかりました"
+msgstr "SlackBuild が見つかりませんでした"
 
 #: src/sourcery:144
 msgid "One SlackBuild found"
-msgstr "SlackBuildがひとつ見つかりました"
+msgstr "1 SlackBuild が見つかりました"
 
 #: src/sourcery:146
 #, python-format
@@ -388,11 +389,11 @@ msgstr "%(num)i SlackBuildsが見つかりました"
 
 #: src/sourcery:150
 msgid "Could not retrieve SlackBuild data"
-msgstr "SlackBuildのデータを取得できませんでした。"
+msgstr "SlackBuild のデータを取得できませんでした"
 
 #: src/sourcery:354
 msgid "SlackBuild information for"
-msgstr "SlackBuildの情報"
+msgstr "SlackBuild の情報"
 
 #: src/sourcery:362 src/sourcery:369
 msgid "Not available."
@@ -401,22 +402,22 @@ msgstr "入手できません"
 #: src/sourcery:422
 #, python-format
 msgid "%(pkg)s %(pkgver)s is going to be installed as a dependency"
-msgstr "%(pkg)s %(pkgver)sが、依存ファイルとしてインストールされます"
+msgstr "%(pkg)s %(pkgver)s が依存関係でインストールされます"
 
 #: src/sourcery:432
 #, python-format
 msgid "%(pkg)s %(pkgver)s is going to be installed"
-msgstr "%(pkg)s %(pkgver)sが、インストールされます"
+msgstr "%(pkg)s %(pkgver)s がインストールされます"
 
 #: src/sourcery:434
 #, python-format
 msgid "%(pkg)s %(pkgver)s is going to be reinstalled"
-msgstr "%(pkg)s %(pkgver)sが、再インストールされます"
+msgstr "%(pkg)s %(pkgver)s が再インストールされます"
 
 #: src/sourcery:436
 #, python-format
 msgid "%(pkg)s %(pkgver)s is going to be removed"
-msgstr "%(pkg)s %(pkgver)sが、削除されます"
+msgstr "%(pkg)s %(pkgver)s が削除されます"
 
 #: src/sourcery:441
 #, python-format
@@ -425,11 +426,11 @@ msgid ""
 "SlackBuild. Install it with GSlapt and try again. If you cannot find a "
 "package in GSlapt, you might have to disable dependencies or do some manual "
 "tweaking."
-msgstr "%(d)s の依存関係のあるパッケージがインストールされていません。また使用できるSlackBuildとして存在していません。 GSlaptで依存関係のあるパッケージをまずインストールしてから、もう一度試してください。GSlaptでパッケージが見つからない場合は、依存関係を無効にするか、いくつかの微調整を手動で行う必要があります。"
+msgstr "%(d)s は依存関係がないように見え、SlackBuild として利用できません。 GSlapt でインストールして、もう一度やり直してください。 GSlapt でパッケージが見つからない場合は、依存関係を無効にするか手動で調整する必要があります。"
 
 #: src/sourcery:588 src/sourcery:1220
 msgid "Status"
-msgstr "ステータス"
+msgstr "状態"
 
 #: src/sourcery:651
 #, python-format
@@ -446,11 +447,11 @@ msgstr "ソースファイルのダウンロード"
 
 #: src/sourcery:872 src/sourcery:880
 msgid "Compiling"
-msgstr "コンパイル"
+msgstr "コンパイル中"
 
 #: src/sourcery:883
 msgid "Removing"
-msgstr "削除"
+msgstr "削除中"
 
 #: src/sourcery:903
 #, python-format
@@ -458,18 +459,18 @@ msgid ""
 "There was an error while compiling %(pkg)s %(pkgver)s. All pending actions "
 "will be purged from the processing queue. You can review the log file for "
 "any errors during compiling."
-msgstr "%(pkg)s %(pkgver)sをコンパイル中にエラーが発生しました。保留中のすべてのアクションは、処理リストから削除されます。コンパイル時のエラーは、ログファイルで確認することができます。"
+msgstr "%(pkg)s %(pkgver)s をコンパイル中にエラーが発生しました。 すべての保留中のアクションは処理キューから削除されます。 コンパイル中のエラーのログファイルを確認できます。"
 
 #: src/sourcery:910
 #, python-format
 msgid ""
 "There was an error while downloading source files for %(pkg)s %(pkgver)s. "
 "All pending actions will be purged from the processing queue."
-msgstr "%(pkg)s %(pkgver)sのソースファイルをダウンロード中にエラーが発生しました。保留中のすべてのアクションは、処理リストから削除されます。"
+msgstr "%(pkg)s %(pkgver)s. のソースファイルをダウンロード中にエラーが発生しました。 すべての保留中のアクションは、処理キューから削除されます。"
 
 #: src/sourcery:955
 msgid "Not available"
-msgstr "入手できません"
+msgstr "利用できません"
 
 #: src/sourcery:1006
 msgid "Error reading log file."
@@ -477,7 +478,7 @@ msgstr "ログファイルの読み取り中にエラーが発生しました"
 
 #: src/sourcery:1223 src/sourcery:1390
 msgid "Name"
-msgstr "名"
+msgstr "名前"
 
 #: src/sourcery:1225 src/sourcery:1391
 msgid "Version"
@@ -485,8 +486,8 @@ msgstr "バージョン"
 
 #: sourcery.desktop.in.h:1 sourcery-kde.desktop.in.h:1
 msgid "Sourcery SlackBuild Manager"
-msgstr "Sourcery·SlackBuild·マネージャー"
+msgstr "Sourcery SlackBuild マネージャー"
 
 #: sourcery.desktop.in.h:2 sourcery-kde.desktop.in.h:2
 msgid "A graphical frontend to slapt-src"
-msgstr "slapt-srcのグラフィカル·フロントエンド"
+msgstr "slapt-src のグラフィカルフロントエンド"

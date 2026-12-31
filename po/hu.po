@@ -8,14 +8,16 @@
 # Péter Polonkai <polesz@nedudu.hu>, 2011
 # Péter Polonkai <polesz@nedudu.hu>, 2011,2013
 # Zoltan Hoppár <zoltanh721@fedoraproject.org>, 2012
+# Zoltán Siposs <zoltan.siposs@gmail.com>, 2016
+# Zoltán Siposs <zoltan.siposs@gmail.com>, 2016
 msgid ""
 msgstr ""
 "Project-Id-Version: Salix\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2014-06-18 14:24+0300\n"
-"PO-Revision-Date: 2015-08-11 11:25+0000\n"
-"Last-Translator: gapan <vlahavas@gmail.com>\n"
-"Language-Team: Hungarian (http://www.transifex.com/gapan/salix/language/hu/)\n"
+"PO-Revision-Date: 2011-01-11 17:09+0000\n"
+"Last-Translator: Zoltán Siposs <zoltan.siposs@gmail.com>, 2016\n"
+"Language-Team: Hungarian (http://app.transifex.com/gapan/salix/language/hu/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -67,11 +69,11 @@ msgstr "Munkakönyvtár törlése. Kis türelmet..."
 
 #: src/sourcery.glade:1097
 msgid "Missing dependency"
-msgstr ""
+msgstr "Hiányzó függőség"
 
 #: src/sourcery.glade:1136
 msgid "Try again"
-msgstr ""
+msgstr "Próbálja újra!"
 
 #: src/sourcery.glade:1210
 msgid "Edit SlackBuild source"
@@ -426,7 +428,7 @@ msgid ""
 "SlackBuild. Install it with GSlapt and try again. If you cannot find a "
 "package in GSlapt, you might have to disable dependencies or do some manual "
 "tweaking."
-msgstr ""
+msgstr "Úgy tűnik a következő függőség hiányzik: %(d)s. SlackBuildként nem érhető el. Telepítse a GSlapt használatával, majd próbálja újra. Ha a GSlapt-ban sem találja a csomagot, akkor vagy ki kell kapcsolni a függőségek kezelését, vagy manuálisan kell megoldania."
 
 #: src/sourcery:588 src/sourcery:1220
 msgid "Status"

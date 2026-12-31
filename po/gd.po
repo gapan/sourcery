@@ -8,9 +8,9 @@ msgstr ""
 "Project-Id-Version: Salix\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2014-06-18 14:24+0300\n"
-"PO-Revision-Date: 2015-08-11 11:25+0000\n"
-"Last-Translator: gapan <vlahavas@gmail.com>\n"
-"Language-Team: Gaelic, Scottish (http://www.transifex.com/gapan/salix/language/gd/)\n"
+"PO-Revision-Date: 2011-01-11 17:09+0000\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: Gaelic, Scottish (http://app.transifex.com/gapan/salix/language/gd/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -198,7 +198,7 @@ msgstr ""
 
 #: src/sourcery.glade:2552
 msgid "Preferences"
-msgstr ""
+msgstr "Roghainnean"
 
 #: src/sourcery.glade:2619
 msgid "<b>SlackBuild Sources</b>"
@@ -285,7 +285,7 @@ msgstr ""
 
 #: src/sourcery.glade:3430 src/sourcery.glade:3822
 msgid "Remove"
-msgstr ""
+msgstr "Thoir air falbh"
 
 #: src/sourcery.glade:3440 src/sourcery.glade:3443 src/sourcery.glade:3834
 msgid "Set options"
@@ -327,7 +327,7 @@ msgstr ""
 
 #: src/sourcery.glade:3681
 msgid "_File"
-msgstr ""
+msgstr "_Faidhle"
 
 #: src/sourcery.glade:3689 src/sourcery.glade:3940
 msgid "Update"
@@ -343,7 +343,7 @@ msgstr ""
 
 #: src/sourcery.glade:3736
 msgid "_Edit"
-msgstr ""
+msgstr "_Deasaich"
 
 #: src/sourcery.glade:3744
 msgid "Unmark all"
@@ -359,7 +359,7 @@ msgstr ""
 
 #: src/sourcery.glade:3894
 msgid "_Help"
-msgstr ""
+msgstr "Cob_hair"
 
 #: src/sourcery.glade:3955
 msgid "Execute pending actions"

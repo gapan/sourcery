@@ -4,20 +4,21 @@
 # 
 # Translators:
 # hugo carvalho <hugokarvalho@gmail.com>, 2012
-# Hugo Carvalho <hugokarvalho@hotmail.com>, 2011-2012,2014
+# Hugo Carvalho <hugokarvalho@hotmail.com>, 2011-2012,2014,2019,2022
+# 9dc2486d5858e5a4d192f5ce124b5be4_cf18c09, 2017
 msgid ""
 msgstr ""
 "Project-Id-Version: Salix\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2014-06-18 14:24+0300\n"
-"PO-Revision-Date: 2015-08-11 11:25+0000\n"
-"Last-Translator: Hugo Carvalho <hugokarvalho@hotmail.com>\n"
-"Language-Team: Portuguese (Portugal) (http://www.transifex.com/gapan/salix/language/pt_PT/)\n"
+"PO-Revision-Date: 2011-01-11 17:09+0000\n"
+"Last-Translator: Hugo Carvalho <hugokarvalho@hotmail.com>, 2011-2012,2014,2019,2022\n"
+"Language-Team: Portuguese (Portugal) (http://app.transifex.com/gapan/salix/language/pt_PT/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: pt_PT\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
 #: src/sourcery.glade:18
 msgid ""
@@ -27,7 +28,7 @@ msgstr "A interface gráfica para o slapt-src, um utilitário para compilar e in
 
 #: src/sourcery.glade:696
 msgid "translator-credits"
-msgstr "Hugo Carvalho <hugokarvalho@gmail.com>"
+msgstr "Hugo Carvalho <hugokarvalho@hotmail.com>"
 
 #: src/sourcery.glade:724
 msgid "Add SlackBuild source"
@@ -471,7 +472,7 @@ msgstr "Não disponível"
 
 #: src/sourcery:1006
 msgid "Error reading log file."
-msgstr "Erro ao ler ficheiro de registo"
+msgstr "Erro ao ler ficheiro de registo."
 
 #: src/sourcery:1223 src/sourcery:1390
 msgid "Name"

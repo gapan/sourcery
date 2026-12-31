@@ -3,19 +3,20 @@
 # This file is distributed under the same license as the PACKAGE package.
 # 
 # Translators:
-# Andrey Frantsuzov <pokazsch@yandex.ru>, 2011
-# goriy <wolfr2@gmail.com>, 2012
-# goriy <wolfr2@gmail.com>, 2012
-# Andrey Frantsuzov <pokazsch@yandex.ru>, 2011-2012
+# ad26c78e4cea31924fe6835256c58e53_c750607 <0538253d2329600969092d4464094b84_7024>, 2011
+# Gregory <wolfr2@gmail.com>, 2012
+# Gregory <wolfr2@gmail.com>, 2012
+# ad26c78e4cea31924fe6835256c58e53_c750607 <0538253d2329600969092d4464094b84_7024>, 2011-2012
 # Анатолий Валерианович <ffox909@mail.ru>, 2014
+# Victor, 2022
 msgid ""
 msgstr ""
 "Project-Id-Version: Salix\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2014-06-18 14:24+0300\n"
-"PO-Revision-Date: 2015-08-11 11:25+0000\n"
-"Last-Translator: Анатолий Валерианович <ffox909@mail.ru>\n"
-"Language-Team: Russian (http://www.transifex.com/gapan/salix/language/ru/)\n"
+"PO-Revision-Date: 2011-01-11 17:09+0000\n"
+"Last-Translator: Victor, 2022\n"
+"Language-Team: Russian (http://app.transifex.com/gapan/salix/language/ru/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -146,16 +147,16 @@ msgstr "Установлен"
 
 #: src/sourcery.glade:1785
 msgid "The package is going to be installed"
-msgstr "Будет установлен"
+msgstr "Пакет будет установлен"
 
 #: src/sourcery.glade:1800
 msgid ""
 "A package with this name is already installed and is going to be reinstalled"
-msgstr "Будет переустановлен"
+msgstr "Пакет с таким именем уже существует и будет переустановлен"
 
 #: src/sourcery.glade:1815
 msgid "The package is going to be removed"
-msgstr "Будет удалён"
+msgstr "Пакет будет удалён"
 
 #: src/sourcery.glade:1900 src/sourcery.glade:3880
 msgid "SlackBuild logs"
